@@ -14,7 +14,7 @@ npm install @extole/specification
 
 ```javascript
 const management = require('@extole/specification/openapi/management.json');
-const managementExpert = require('@extole/specification/openapi/management-expert.json');
+const componentBuildingBlocks = require('@extole/specification/openapi/component-building-blocks.json');
 const integrationServer = require('@extole/specification/openapi/integration-server-to-extole.json');
 const integrationConsumer = require('@extole/specification/openapi/integration-consumer-to-extole.json');
 ```
@@ -23,7 +23,7 @@ const integrationConsumer = require('@extole/specification/openapi/integration-c
 
 ```javascript
 import management from '@extole/specification/openapi/management.json' with { type: 'json' };
-import managementExpert from '@extole/specification/openapi/management-expert.json' with { type: 'json' };
+import componentBuildingBlocks from '@extole/specification/openapi/component-building-blocks.json' with { type: 'json' };
 import integrationServer from '@extole/specification/openapi/integration-server-to-extole.json' with { type: 'json' };
 import integrationConsumer from '@extole/specification/openapi/integration-consumer-to-extole.json' with { type: 'json' };
 ```
@@ -36,12 +36,12 @@ const managementCollection = require('@extole/specification/postman/management.j
 
 ## Published bundles
 
-| File                                  | Description                                                                                                                                |
-| ------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------ |
-| `management.json`                     | Administrative configuration: campaigns, components, audiences, persons, rewards, reporting setup, and admin tooling.                      |
-| `management-expert.json`              | Advanced expert-only configuration: campaign controllers, typed actions and triggers, advanced component types, and other expert surfaces. |
-| `integration-server-to-extole.json`   | Backend server-to-Extole integration: event submission, person lookup, zone rendering, token management, and reward retrieval.             |
-| `integration-consumer-to-extole.json` | Consumer-to-Extole integration: consumer event submission, zone rendering, profile management, and SDK-backing operations.                 |
+| File                                  | Description                                                                                                                        |
+| ------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `management.json`                     | Administrative configuration: campaigns, components, audiences, persons, rewards, reporting setup, and admin tooling.              |
+| `component-building-blocks.json`      | Component Building Blocks API: campaign controllers with their triggers and actions, component types, and reporting configuration. |
+| `integration-server-to-extole.json`   | Backend server-to-Extole integration: event submission, person lookup, zone rendering, token management, and reward retrieval.     |
+| `integration-consumer-to-extole.json` | Consumer-to-Extole integration: consumer event submission, zone rendering, profile management, and SDK-backing operations.         |
 
 ## Expression context types
 
