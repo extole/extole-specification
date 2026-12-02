@@ -1,0 +1,29 @@
+{
+  "bundles": [
+    {
+      "file": "integration-consumer-to-extole.json",
+      "title": "Integration API - Consumer to Extole",
+      "group": "Consumer to Extole API",
+      "visibility": "visible"
+    },
+    {
+      "file": "integration-server-to-extole.json",
+      "title": "Integration API - Server to Extole",
+      "group": "Server to Extole API",
+      "visibility": "visible"
+    },
+    {
+      "file": "management.json",
+      "title": "Management API",
+      "group": "Management API",
+      "visibility": "visible"
+    },
+    {
+      "file": "feature-building-blocks.json",
+      "title": "Feature Building Blocks APIs",
+      "group": "Feature Building Blocks APIs",
+      "visibility": "expert",
+      "directory": "feature-building-blocks"
+    }
+  ]
+}

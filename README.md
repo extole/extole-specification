@@ -14,7 +14,7 @@ npm install @extole/specification
 
 ```javascript
 const management = require('@extole/specification/openapi/management.json');
-const componentBuildingBlocks = require('@extole/specification/openapi/component-building-blocks.json');
+const featureBuildingBlocks = require('@extole/specification/openapi/feature-building-blocks.json');
 const integrationServer = require('@extole/specification/openapi/integration-server-to-extole.json');
 const integrationConsumer = require('@extole/specification/openapi/integration-consumer-to-extole.json');
 ```
@@ -23,7 +23,7 @@ const integrationConsumer = require('@extole/specification/openapi/integration-c
 
 ```javascript
 import management from '@extole/specification/openapi/management.json' with { type: 'json' };
-import componentBuildingBlocks from '@extole/specification/openapi/component-building-blocks.json' with { type: 'json' };
+import featureBuildingBlocks from '@extole/specification/openapi/feature-building-blocks.json' with { type: 'json' };
 import integrationServer from '@extole/specification/openapi/integration-server-to-extole.json' with { type: 'json' };
 import integrationConsumer from '@extole/specification/openapi/integration-consumer-to-extole.json' with { type: 'json' };
 ```
@@ -36,12 +36,14 @@ const managementCollection = require('@extole/specification/postman/management.j
 
 ## Published bundles
 
-| File                                  | Description                                                                                                                        |
-| ------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------- |
-| `management.json`                     | Administrative configuration: campaigns, components, audiences, persons, rewards, reporting setup, and admin tooling.              |
-| `component-building-blocks.json`      | Component Building Blocks API: campaign controllers with their triggers and actions, component types, and reporting configuration. |
-| `integration-server-to-extole.json`   | Backend server-to-Extole integration: event submission, person lookup, zone rendering, token management, and reward retrieval.     |
-| `integration-consumer-to-extole.json` | Consumer-to-Extole integration: consumer event submission, zone rendering, profile management, and SDK-backing operations.         |
+| File                                  | Description                                                                                                                       |
+| ------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------- |
+| `integration-consumer-to-extole.json` | Consumer-to-Extole integration: consumer event submission, zone rendering, profile management, and SDK-backing operations.        |
+| `integration-server-to-extole.json`   | Backend server-to-Extole integration: event submission, person lookup, zone rendering, token management, and reward retrieval.    |
+| `management.json`                     | Administrative configuration: campaigns, components, audiences, persons, rewards, reporting setup, and admin tooling.             |
+| `feature-building-blocks.json`        | Feature Building Blocks APIs: campaign controllers with their triggers and actions, component types, and reporting configuration. |
+
+[`published-bundles.json`](published-bundles.json) lists the bundles in `openapi/`, with each one's title. The spec sync from [extole/openapi](https://github.com/extole/openapi) writes it with the bundles, and replaces the bundles it no longer lists.
 
 ## Expression context types
 
