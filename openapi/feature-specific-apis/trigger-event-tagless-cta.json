@@ -205,7 +205,9 @@
       },
       "SendEventFromSiteOrAppRequest": {
         "type": "object",
-        "required": ["event_name"],
+        "required": [
+          "event_name"
+        ],
         "properties": {
           "data": {
             "description": "Data sent with the event, as key and value pairs. Any key not listed below is also kept with the event.",
@@ -225,7 +227,9 @@
           "event_name": {
             "description": "The event this trigger event listens for.",
             "type": "string",
-            "enum": ["tagless_cta"]
+            "enum": [
+              "tagless_cta"
+            ]
           }
         }
       }
