@@ -1,5 +1,29 @@
 # Changelog
 
+## [2.0.0](https://github.com/extole/extole-specification/compare/v1.1.2...v2.0.0) (2026-12-04)
+
+
+### ⚠ BREAKING CHANGES
+
+* openapi/component-building-blocks.json and postman/component-building-blocks.json are now feature-building-blocks.json.
+* openapi/management-expert.json and postman/management-expert.json are now openapi/component-building-blocks.json and postman/component-building-blocks.json.
+
+### Features
+
+* list the bundles in published-bundles.json ([dfc9d4f](https://github.com/extole/extole-specification/commit/dfc9d4f6e9b09df485bbb499f085a01915d1d12b))
+* ship published-bundles.json in the npm package ([154adf6](https://github.com/extole/extole-specification/commit/154adf67181fce91f5968d4e4d7bd5233f32287c))
+
+
+### Bug Fixes
+
+* **postman:** remove the collections of bundles that are gone ([d872590](https://github.com/extole/extole-specification/commit/d8725906f1e69873b5e859196e7f642c44b1087b))
+
+
+### Code Refactoring
+
+* rename management-expert.json to component-building-blocks.json ([f4e7363](https://github.com/extole/extole-specification/commit/f4e73638300310732737ae020f601ec7d0bf8f6a))
+* rename the expert bundle to feature-building-blocks ([61fa76e](https://github.com/extole/extole-specification/commit/61fa76e48661db30cd56d9e87abe8e3438569eb2))
+
 ## [1.1.2](https://github.com/extole/extole-specification/compare/v1.1.1...v1.1.2) (2026-07-16)
 
 
