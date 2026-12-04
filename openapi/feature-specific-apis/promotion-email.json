@@ -17,9 +17,7 @@
         "summary": "Send Now",
         "description": "Sends this email to one person now, by submitting one of the events that trigger it. Returns once identity resolution has completed, so the send is attributed to a known person - which suits low-volume, interactive sending from an admin or a user interface rather than bulk traffic; use Send Async for that.",
         "x-extole-type": "SERVER_TO_EXTOLE",
-        "tags": [
-          "ACTION"
-        ],
+        "tags": ["ACTION"],
         "parameters": [
           {
             "name": "event_name",
@@ -28,9 +26,7 @@
             "description": "The event that triggers this email. Any of the events this email listens for sends it.",
             "schema": {
               "type": "string",
-              "enum": [
-                "generic_promotion_email_triggered"
-              ]
+              "enum": ["generic_promotion_email_triggered"]
             }
           }
         ],
@@ -51,10 +47,7 @@
               "application/json": {
                 "schema": {
                   "type": "object",
-                  "required": [
-                    "event_id",
-                    "person_id"
-                  ],
+                  "required": ["event_id", "person_id"],
                   "properties": {
                     "event_id": {
                       "type": "string",
@@ -137,9 +130,7 @@
         "summary": "Send Async",
         "description": "Sends this email to one person without waiting for identity resolution: the event is accepted immediately and resolved afterwards. Call it once per recipient - it takes one person, and exists for sending to many of them at volume from your own backend.",
         "x-extole-type": "SERVER_TO_EXTOLE",
-        "tags": [
-          "ACTION"
-        ],
+        "tags": ["ACTION"],
         "parameters": [
           {
             "name": "event_name",
@@ -148,9 +139,7 @@
             "description": "The event that triggers this email. Any of the events this email listens for sends it.",
             "schema": {
               "type": "string",
-              "enum": [
-                "generic_promotion_email_triggered"
-              ]
+              "enum": ["generic_promotion_email_triggered"]
             }
           }
         ],
@@ -171,9 +160,7 @@
               "application/json": {
                 "schema": {
                   "type": "object",
-                  "required": [
-                    "event_id"
-                  ],
+                  "required": ["event_id"],
                   "properties": {
                     "event_id": {
                       "type": "string",
@@ -304,9 +291,7 @@
       },
       "SendNowRequest": {
         "type": "object",
-        "required": [
-          "email"
-        ],
+        "required": ["email"],
         "properties": {
           "sandbox": {
             "description": "Sandbox the event runs in, which also decides the container it is recorded in. Without it, the event runs your published campaigns in production. Sandbox values: https://docs.extole.com/technical/integration-overview/sandboxes",
@@ -325,9 +310,7 @@
       },
       "SendAsyncRequest": {
         "type": "object",
-        "required": [
-          "email"
-        ],
+        "required": ["email"],
         "properties": {
           "sandbox": {
             "description": "Sandbox the event runs in, which also decides the container it is recorded in. Without it, the event runs your published campaigns in production. Sandbox values: https://docs.extole.com/technical/integration-overview/sandboxes",

@@ -28,7 +28,7 @@ jobs:
       - name: Prepare site
         run: |
           mkdir -p _site/openapi
-          cp index.html _site/
+          cp index.html published-bundles.json _site/
           cp .nojekyll _site/
           cp openapi/*.json _site/openapi/
 

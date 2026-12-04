@@ -25,9 +25,7 @@
             "description": "The event this trigger event listens for.",
             "schema": {
               "type": "string",
-              "enum": [
-                "event"
-              ]
+              "enum": ["event"]
             }
           }
         ],
@@ -48,10 +46,7 @@
               "application/json": {
                 "schema": {
                   "type": "object",
-                  "required": [
-                    "event_id",
-                    "person_id"
-                  ],
+                  "required": ["event_id", "person_id"],
                   "properties": {
                     "event_id": {
                       "type": "string",

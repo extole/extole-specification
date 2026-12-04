@@ -231,6 +231,18 @@ async function main(): Promise<void> {
     );
   }
 
+  const keys = new Set(files.map(collectionKeyFromFilename));
+  for (const [key, collection] of Object.entries(mapping.collections)) {
+    if (keys.has(key)) {
+      continue;
+    }
+    console.log(
+      `Deleting collection ${collection.name} (${collection.uid}): postman/ has no ${key}.json`,
+    );
+    await deleteCollection(apiKey, collection.uid);
+    delete mapping.collections[key];
+  }
+
   writeMapping(mapping);
 
   console.log('\nPublish complete.');

@@ -24,6 +24,23 @@ if (bundles.length === 0) {
   process.exit(1);
 }
 
+const bundleNames = new Set(
+  bundles.map((bundle) => path.basename(bundle, '.json')),
+);
+for (const collectionFile of fs.readdirSync(postmanDir)) {
+  const name = path.basename(collectionFile, '.json');
+  if (
+    collectionFile.endsWith('.json') &&
+    !collectionFile.startsWith('.') &&
+    !bundleNames.has(name)
+  ) {
+    console.log(
+      `Removing postman/${collectionFile}: openapi/ has no ${name}.json`,
+    );
+    fs.unlinkSync(path.join(postmanDir, collectionFile));
+  }
+}
+
 for (const bundle of bundles) {
   const name = path.basename(bundle, '.json');
   const src = path.join(openapiDir, bundle);
