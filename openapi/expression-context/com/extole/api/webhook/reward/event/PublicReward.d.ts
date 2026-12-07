@@ -10,7 +10,7 @@ export interface PublicReward {
     getInstructions(): string | null;
     getLink(): string | null;
     getPartnerRewardId(): string | null;
-    getPartnerRewardKeyType(): string;
+    getPartnerRewardKeyType(): string | null;
     getPartnerRewardSupplierId(): string | null;
     getPartnerUserId(): string | null;
     getPersonId(): string;
