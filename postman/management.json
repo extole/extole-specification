@@ -388425,7 +388425,7 @@
           "request": {
             "name": "Create an erasure request",
             "description": {
-              "content": "Submits an irreversible GDPR/privacy erasure request for a person's data. All personal data associated with the specified person is permanently deleted. Returns the erasure record.",
+              "content": "Submits an irreversible GDPR/privacy erasure request for a person's data. All personal data associated with the specified person is permanently deleted. Returns the erasure record. An email address that fails email validation, or that matches no person, still returns a COMPLETED erasure record. A blank email address, or one longer than 255 characters, returns invalid_erasure_email.",
               "type": "text/plain"
             },
             "url": {
@@ -504206,7 +504206,7 @@
               { "key": "Accept", "value": "<string>" }
             ],
             "method": "PATCH",
-            "body": { "mode": "raw", "raw": "laboris pariatur" },
+            "body": { "mode": "raw", "raw": "quis voluptate consequat" },
             "auth": null
           },
           "response": [
@@ -504241,7 +504241,7 @@
                   }
                 ],
                 "method": "PATCH",
-                "body": { "mode": "raw", "raw": "laboris pariatur" }
+                "body": { "mode": "raw", "raw": "quis voluptate consequat" }
               },
               "status": "Bad Request",
               "code": 400,
@@ -504280,7 +504280,7 @@
                   }
                 ],
                 "method": "PATCH",
-                "body": { "mode": "raw", "raw": "laboris pariatur" }
+                "body": { "mode": "raw", "raw": "quis voluptate consequat" }
               },
               "status": "Bad Request",
               "code": 400,
@@ -504319,7 +504319,7 @@
                   }
                 ],
                 "method": "PATCH",
-                "body": { "mode": "raw", "raw": "laboris pariatur" }
+                "body": { "mode": "raw", "raw": "quis voluptate consequat" }
               },
               "status": "Bad Request",
               "code": 400,
@@ -504358,7 +504358,7 @@
                   }
                 ],
                 "method": "PATCH",
-                "body": { "mode": "raw", "raw": "laboris pariatur" }
+                "body": { "mode": "raw", "raw": "quis voluptate consequat" }
               },
               "status": "Bad Request",
               "code": 400,
@@ -504397,7 +504397,7 @@
                   }
                 ],
                 "method": "PATCH",
-                "body": { "mode": "raw", "raw": "laboris pariatur" }
+                "body": { "mode": "raw", "raw": "quis voluptate consequat" }
               },
               "status": "Bad Request",
               "code": 400,
@@ -504436,7 +504436,7 @@
                   }
                 ],
                 "method": "PATCH",
-                "body": { "mode": "raw", "raw": "laboris pariatur" }
+                "body": { "mode": "raw", "raw": "quis voluptate consequat" }
               },
               "status": "Bad Request",
               "code": 400,
@@ -504475,7 +504475,7 @@
                   }
                 ],
                 "method": "PATCH",
-                "body": { "mode": "raw", "raw": "laboris pariatur" }
+                "body": { "mode": "raw", "raw": "quis voluptate consequat" }
               },
               "status": "Bad Request",
               "code": 400,
@@ -504514,7 +504514,7 @@
                   }
                 ],
                 "method": "PATCH",
-                "body": { "mode": "raw", "raw": "laboris pariatur" }
+                "body": { "mode": "raw", "raw": "quis voluptate consequat" }
               },
               "status": "Bad Request",
               "code": 400,
@@ -504553,7 +504553,7 @@
                   }
                 ],
                 "method": "PATCH",
-                "body": { "mode": "raw", "raw": "laboris pariatur" }
+                "body": { "mode": "raw", "raw": "quis voluptate consequat" }
               },
               "status": "Bad Request",
               "code": 400,
@@ -504592,7 +504592,7 @@
                   }
                 ],
                 "method": "PATCH",
-                "body": { "mode": "raw", "raw": "laboris pariatur" }
+                "body": { "mode": "raw", "raw": "quis voluptate consequat" }
               },
               "status": "Bad Request",
               "code": 400,
@@ -504631,7 +504631,7 @@
                   }
                 ],
                 "method": "PATCH",
-                "body": { "mode": "raw", "raw": "laboris pariatur" }
+                "body": { "mode": "raw", "raw": "quis voluptate consequat" }
               },
               "status": "Bad Request",
               "code": 400,
@@ -504670,7 +504670,7 @@
                   }
                 ],
                 "method": "PATCH",
-                "body": { "mode": "raw", "raw": "laboris pariatur" }
+                "body": { "mode": "raw", "raw": "quis voluptate consequat" }
               },
               "status": "Unauthorized",
               "code": 401,
@@ -504709,7 +504709,7 @@
                   }
                 ],
                 "method": "PATCH",
-                "body": { "mode": "raw", "raw": "laboris pariatur" }
+                "body": { "mode": "raw", "raw": "quis voluptate consequat" }
               },
               "status": "Payment Required",
               "code": 402,
@@ -504748,7 +504748,7 @@
                   }
                 ],
                 "method": "PATCH",
-                "body": { "mode": "raw", "raw": "laboris pariatur" }
+                "body": { "mode": "raw", "raw": "quis voluptate consequat" }
               },
               "status": "Forbidden",
               "code": 403,
@@ -504787,7 +504787,7 @@
                   }
                 ],
                 "method": "PATCH",
-                "body": { "mode": "raw", "raw": "laboris pariatur" }
+                "body": { "mode": "raw", "raw": "quis voluptate consequat" }
               },
               "status": "Forbidden",
               "code": 403,
@@ -504826,7 +504826,7 @@
                   }
                 ],
                 "method": "PATCH",
-                "body": { "mode": "raw", "raw": "laboris pariatur" }
+                "body": { "mode": "raw", "raw": "quis voluptate consequat" }
               },
               "status": "Forbidden",
               "code": 403,
@@ -504865,7 +504865,7 @@
                   }
                 ],
                 "method": "PATCH",
-                "body": { "mode": "raw", "raw": "laboris pariatur" }
+                "body": { "mode": "raw", "raw": "quis voluptate consequat" }
               },
               "status": "Forbidden",
               "code": 403,
@@ -504904,7 +504904,7 @@
                   }
                 ],
                 "method": "PATCH",
-                "body": { "mode": "raw", "raw": "laboris pariatur" }
+                "body": { "mode": "raw", "raw": "quis voluptate consequat" }
               },
               "status": "Unsupported Media Type",
               "code": 415,
@@ -504943,7 +504943,7 @@
                   }
                 ],
                 "method": "PATCH",
-                "body": { "mode": "raw", "raw": "laboris pariatur" }
+                "body": { "mode": "raw", "raw": "quis voluptate consequat" }
               },
               "status": "Too Many Requests",
               "code": 429,
@@ -504982,7 +504982,7 @@
                   }
                 ],
                 "method": "PATCH",
-                "body": { "mode": "raw", "raw": "laboris pariatur" }
+                "body": { "mode": "raw", "raw": "quis voluptate consequat" }
               },
               "status": "Bad Gateway",
               "code": 502,
@@ -505021,7 +505021,7 @@
                   }
                 ],
                 "method": "PATCH",
-                "body": { "mode": "raw", "raw": "laboris pariatur" }
+                "body": { "mode": "raw", "raw": "quis voluptate consequat" }
               },
               "status": "Bad Gateway",
               "code": 502,
