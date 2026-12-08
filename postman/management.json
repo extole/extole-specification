@@ -21981,6 +21981,191 @@
               "_postman_previewlanguage": "json"
             },
             {
+              "id": "96e872f0-c0d6-49b6-b69e-009fb2520671",
+              "name": "transform_column_values_null_value_action_required",
+              "originalRequest": {
+                "url": {
+                  "path": ["v6", "jobs"],
+                  "host": ["{{baseUrl}}"],
+                  "query": [],
+                  "variable": []
+                },
+                "header": [
+                  { "key": "Content-Type", "value": "<string>" },
+                  { "key": "Accept", "value": "<string>" },
+                  {
+                    "description": {
+                      "content": "Added as a part of security scheme: apikey",
+                      "type": "text/plain"
+                    },
+                    "key": "Authorization",
+                    "value": "<API Key>"
+                  }
+                ],
+                "method": "POST",
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n  \"component_ids\": [\n    \"component_id\"\n  ],\n  \"component_references\": [\n    {\n      \"component_id\": \"component_id\",\n      \"socket_names\": [\n        \"socket_name\"\n      ]\n    }\n  ],\n  \"enabled\": true,\n  \"name\": \"name\",\n  \"tasks\": [\n    {\n      \"component_ids\": [\n        \"component_id\"\n      ],\n      \"component_references\": [\n        {\n          \"component_id\": \"component_id\",\n          \"socket_names\": [\n            \"socket_name\"\n          ]\n        }\n      ],\n      \"enabled\": true,\n      \"expected_headers\": [\n        \"expected_header\"\n      ],\n      \"match_mode\": \"EXACT_SET\",\n      \"on_mismatch\": \"FAIL\",\n      \"order\": 1,\n      \"parent_job_id\": \"parent_job_id\",\n      \"task_type\": \"FILE_HEADER_VALIDATOR\"\n    }\n  ],\n  \"triggers\": [\n    {\n      \"component_ids\": [\n        \"component_id\"\n      ],\n      \"component_references\": [\n        {\n          \"component_id\": \"component_id\",\n          \"socket_names\": [\n            \"socket_name\"\n          ]\n        }\n      ],\n      \"directory_path\": \"directory_path\",\n      \"enabled\": true,\n      \"match_type\": \"EXACT\",\n      \"parent_job_id\": \"parent_job_id\",\n      \"pattern\": \"pattern\",\n      \"sftp_destination_id\": \"sftp_destination_id\",\n      \"trigger_type\": \"FILE_NAME_MATCHES\"\n    }\n  ]\n}",
+                  "options": {
+                    "raw": { "headerFamily": "json", "language": "json" }
+                  }
+                }
+              },
+              "status": "Bad Request",
+              "code": 400,
+              "header": [{ "key": "Content-Type", "value": "<string>" }],
+              "cookie": [],
+              "_postman_previewlanguage": "json"
+            },
+            {
+              "id": "9ec7a240-6b74-43cb-bb22-84bc08ee06b2",
+              "name": "transform_column_values_script_invalid",
+              "originalRequest": {
+                "url": {
+                  "path": ["v6", "jobs"],
+                  "host": ["{{baseUrl}}"],
+                  "query": [],
+                  "variable": []
+                },
+                "header": [
+                  { "key": "Content-Type", "value": "<string>" },
+                  { "key": "Accept", "value": "<string>" },
+                  {
+                    "description": {
+                      "content": "Added as a part of security scheme: apikey",
+                      "type": "text/plain"
+                    },
+                    "key": "Authorization",
+                    "value": "<API Key>"
+                  }
+                ],
+                "method": "POST",
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n  \"component_ids\": [\n    \"component_id\"\n  ],\n  \"component_references\": [\n    {\n      \"component_id\": \"component_id\",\n      \"socket_names\": [\n        \"socket_name\"\n      ]\n    }\n  ],\n  \"enabled\": true,\n  \"name\": \"name\",\n  \"tasks\": [\n    {\n      \"component_ids\": [\n        \"component_id\"\n      ],\n      \"component_references\": [\n        {\n          \"component_id\": \"component_id\",\n          \"socket_names\": [\n            \"socket_name\"\n          ]\n        }\n      ],\n      \"enabled\": true,\n      \"expected_headers\": [\n        \"expected_header\"\n      ],\n      \"match_mode\": \"EXACT_SET\",\n      \"on_mismatch\": \"FAIL\",\n      \"order\": 1,\n      \"parent_job_id\": \"parent_job_id\",\n      \"task_type\": \"FILE_HEADER_VALIDATOR\"\n    }\n  ],\n  \"triggers\": [\n    {\n      \"component_ids\": [\n        \"component_id\"\n      ],\n      \"component_references\": [\n        {\n          \"component_id\": \"component_id\",\n          \"socket_names\": [\n            \"socket_name\"\n          ]\n        }\n      ],\n      \"directory_path\": \"directory_path\",\n      \"enabled\": true,\n      \"match_type\": \"EXACT\",\n      \"parent_job_id\": \"parent_job_id\",\n      \"pattern\": \"pattern\",\n      \"sftp_destination_id\": \"sftp_destination_id\",\n      \"trigger_type\": \"FILE_NAME_MATCHES\"\n    }\n  ]\n}",
+                  "options": {
+                    "raw": { "headerFamily": "json", "language": "json" }
+                  }
+                }
+              },
+              "status": "Bad Request",
+              "code": 400,
+              "header": [{ "key": "Content-Type", "value": "<string>" }],
+              "cookie": [],
+              "_postman_previewlanguage": "json"
+            },
+            {
+              "id": "5e0aac9a-e4fe-4cb4-b27e-a89d7046b7df",
+              "name": "transform_column_values_script_not_javascript",
+              "originalRequest": {
+                "url": {
+                  "path": ["v6", "jobs"],
+                  "host": ["{{baseUrl}}"],
+                  "query": [],
+                  "variable": []
+                },
+                "header": [
+                  { "key": "Content-Type", "value": "<string>" },
+                  { "key": "Accept", "value": "<string>" },
+                  {
+                    "description": {
+                      "content": "Added as a part of security scheme: apikey",
+                      "type": "text/plain"
+                    },
+                    "key": "Authorization",
+                    "value": "<API Key>"
+                  }
+                ],
+                "method": "POST",
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n  \"component_ids\": [\n    \"component_id\"\n  ],\n  \"component_references\": [\n    {\n      \"component_id\": \"component_id\",\n      \"socket_names\": [\n        \"socket_name\"\n      ]\n    }\n  ],\n  \"enabled\": true,\n  \"name\": \"name\",\n  \"tasks\": [\n    {\n      \"component_ids\": [\n        \"component_id\"\n      ],\n      \"component_references\": [\n        {\n          \"component_id\": \"component_id\",\n          \"socket_names\": [\n            \"socket_name\"\n          ]\n        }\n      ],\n      \"enabled\": true,\n      \"expected_headers\": [\n        \"expected_header\"\n      ],\n      \"match_mode\": \"EXACT_SET\",\n      \"on_mismatch\": \"FAIL\",\n      \"order\": 1,\n      \"parent_job_id\": \"parent_job_id\",\n      \"task_type\": \"FILE_HEADER_VALIDATOR\"\n    }\n  ],\n  \"triggers\": [\n    {\n      \"component_ids\": [\n        \"component_id\"\n      ],\n      \"component_references\": [\n        {\n          \"component_id\": \"component_id\",\n          \"socket_names\": [\n            \"socket_name\"\n          ]\n        }\n      ],\n      \"directory_path\": \"directory_path\",\n      \"enabled\": true,\n      \"match_type\": \"EXACT\",\n      \"parent_job_id\": \"parent_job_id\",\n      \"pattern\": \"pattern\",\n      \"sftp_destination_id\": \"sftp_destination_id\",\n      \"trigger_type\": \"FILE_NAME_MATCHES\"\n    }\n  ]\n}",
+                  "options": {
+                    "raw": { "headerFamily": "json", "language": "json" }
+                  }
+                }
+              },
+              "status": "Bad Request",
+              "code": 400,
+              "header": [{ "key": "Content-Type", "value": "<string>" }],
+              "cookie": [],
+              "_postman_previewlanguage": "json"
+            },
+            {
+              "id": "21a5c6f1-efb8-4963-861b-82589e8b2619",
+              "name": "transform_column_values_script_required",
+              "originalRequest": {
+                "url": {
+                  "path": ["v6", "jobs"],
+                  "host": ["{{baseUrl}}"],
+                  "query": [],
+                  "variable": []
+                },
+                "header": [
+                  { "key": "Content-Type", "value": "<string>" },
+                  { "key": "Accept", "value": "<string>" },
+                  {
+                    "description": {
+                      "content": "Added as a part of security scheme: apikey",
+                      "type": "text/plain"
+                    },
+                    "key": "Authorization",
+                    "value": "<API Key>"
+                  }
+                ],
+                "method": "POST",
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n  \"component_ids\": [\n    \"component_id\"\n  ],\n  \"component_references\": [\n    {\n      \"component_id\": \"component_id\",\n      \"socket_names\": [\n        \"socket_name\"\n      ]\n    }\n  ],\n  \"enabled\": true,\n  \"name\": \"name\",\n  \"tasks\": [\n    {\n      \"component_ids\": [\n        \"component_id\"\n      ],\n      \"component_references\": [\n        {\n          \"component_id\": \"component_id\",\n          \"socket_names\": [\n            \"socket_name\"\n          ]\n        }\n      ],\n      \"enabled\": true,\n      \"expected_headers\": [\n        \"expected_header\"\n      ],\n      \"match_mode\": \"EXACT_SET\",\n      \"on_mismatch\": \"FAIL\",\n      \"order\": 1,\n      \"parent_job_id\": \"parent_job_id\",\n      \"task_type\": \"FILE_HEADER_VALIDATOR\"\n    }\n  ],\n  \"triggers\": [\n    {\n      \"component_ids\": [\n        \"component_id\"\n      ],\n      \"component_references\": [\n        {\n          \"component_id\": \"component_id\",\n          \"socket_names\": [\n            \"socket_name\"\n          ]\n        }\n      ],\n      \"directory_path\": \"directory_path\",\n      \"enabled\": true,\n      \"match_type\": \"EXACT\",\n      \"parent_job_id\": \"parent_job_id\",\n      \"pattern\": \"pattern\",\n      \"sftp_destination_id\": \"sftp_destination_id\",\n      \"trigger_type\": \"FILE_NAME_MATCHES\"\n    }\n  ]\n}",
+                  "options": {
+                    "raw": { "headerFamily": "json", "language": "json" }
+                  }
+                }
+              },
+              "status": "Bad Request",
+              "code": 400,
+              "header": [{ "key": "Content-Type", "value": "<string>" }],
+              "cookie": [],
+              "_postman_previewlanguage": "json"
+            },
+            {
+              "id": "3fb63088-9e99-45f2-9368-2ed6e7e81399",
+              "name": "transform_column_values_target_column_required",
+              "originalRequest": {
+                "url": {
+                  "path": ["v6", "jobs"],
+                  "host": ["{{baseUrl}}"],
+                  "query": [],
+                  "variable": []
+                },
+                "header": [
+                  { "key": "Content-Type", "value": "<string>" },
+                  { "key": "Accept", "value": "<string>" },
+                  {
+                    "description": {
+                      "content": "Added as a part of security scheme: apikey",
+                      "type": "text/plain"
+                    },
+                    "key": "Authorization",
+                    "value": "<API Key>"
+                  }
+                ],
+                "method": "POST",
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n  \"component_ids\": [\n    \"component_id\"\n  ],\n  \"component_references\": [\n    {\n      \"component_id\": \"component_id\",\n      \"socket_names\": [\n        \"socket_name\"\n      ]\n    }\n  ],\n  \"enabled\": true,\n  \"name\": \"name\",\n  \"tasks\": [\n    {\n      \"component_ids\": [\n        \"component_id\"\n      ],\n      \"component_references\": [\n        {\n          \"component_id\": \"component_id\",\n          \"socket_names\": [\n            \"socket_name\"\n          ]\n        }\n      ],\n      \"enabled\": true,\n      \"expected_headers\": [\n        \"expected_header\"\n      ],\n      \"match_mode\": \"EXACT_SET\",\n      \"on_mismatch\": \"FAIL\",\n      \"order\": 1,\n      \"parent_job_id\": \"parent_job_id\",\n      \"task_type\": \"FILE_HEADER_VALIDATOR\"\n    }\n  ],\n  \"triggers\": [\n    {\n      \"component_ids\": [\n        \"component_id\"\n      ],\n      \"component_references\": [\n        {\n          \"component_id\": \"component_id\",\n          \"socket_names\": [\n            \"socket_name\"\n          ]\n        }\n      ],\n      \"directory_path\": \"directory_path\",\n      \"enabled\": true,\n      \"match_type\": \"EXACT\",\n      \"parent_job_id\": \"parent_job_id\",\n      \"pattern\": \"pattern\",\n      \"sftp_destination_id\": \"sftp_destination_id\",\n      \"trigger_type\": \"FILE_NAME_MATCHES\"\n    }\n  ]\n}",
+                  "options": {
+                    "raw": { "headerFamily": "json", "language": "json" }
+                  }
+                }
+              },
+              "status": "Bad Request",
+              "code": 400,
+              "header": [{ "key": "Content-Type", "value": "<string>" }],
+              "cookie": [],
+              "_postman_previewlanguage": "json"
+            },
+            {
               "id": "758364e5-2687-4490-981f-eba2ec050e7b",
               "name": "trigger_evaluation_failed",
               "originalRequest": {
@@ -31091,6 +31276,191 @@
               "_postman_previewlanguage": "json"
             },
             {
+              "id": "82e2fa65-f716-4b08-8c1b-f3989c937155",
+              "name": "transform_column_values_null_value_action_required",
+              "originalRequest": {
+                "url": {
+                  "path": ["v6", "jobs", ":jobId", "tasks"],
+                  "host": ["{{baseUrl}}"],
+                  "query": [],
+                  "variable": []
+                },
+                "header": [
+                  { "key": "Content-Type", "value": "<string>" },
+                  { "key": "Accept", "value": "<string>" },
+                  {
+                    "description": {
+                      "content": "Added as a part of security scheme: apikey",
+                      "type": "text/plain"
+                    },
+                    "key": "Authorization",
+                    "value": "<API Key>"
+                  }
+                ],
+                "method": "POST",
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n  \"component_ids\": [\n    \"component_id\"\n  ],\n  \"component_references\": [\n    {\n      \"component_id\": \"component_id\",\n      \"socket_names\": [\n        \"socket_name\"\n      ]\n    }\n  ],\n  \"enabled\": true,\n  \"expected_headers\": [\n    \"expected_header\"\n  ],\n  \"match_mode\": \"EXACT_SET\",\n  \"on_mismatch\": \"FAIL\",\n  \"order\": 1,\n  \"parent_job_id\": \"parent_job_id\",\n  \"task_type\": \"FILE_HEADER_VALIDATOR\"\n}",
+                  "options": {
+                    "raw": { "headerFamily": "json", "language": "json" }
+                  }
+                }
+              },
+              "status": "Bad Request",
+              "code": 400,
+              "header": [{ "key": "Content-Type", "value": "<string>" }],
+              "cookie": [],
+              "_postman_previewlanguage": "json"
+            },
+            {
+              "id": "0547b5be-f843-4b3e-b9c3-257965d86652",
+              "name": "transform_column_values_script_invalid",
+              "originalRequest": {
+                "url": {
+                  "path": ["v6", "jobs", ":jobId", "tasks"],
+                  "host": ["{{baseUrl}}"],
+                  "query": [],
+                  "variable": []
+                },
+                "header": [
+                  { "key": "Content-Type", "value": "<string>" },
+                  { "key": "Accept", "value": "<string>" },
+                  {
+                    "description": {
+                      "content": "Added as a part of security scheme: apikey",
+                      "type": "text/plain"
+                    },
+                    "key": "Authorization",
+                    "value": "<API Key>"
+                  }
+                ],
+                "method": "POST",
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n  \"component_ids\": [\n    \"component_id\"\n  ],\n  \"component_references\": [\n    {\n      \"component_id\": \"component_id\",\n      \"socket_names\": [\n        \"socket_name\"\n      ]\n    }\n  ],\n  \"enabled\": true,\n  \"expected_headers\": [\n    \"expected_header\"\n  ],\n  \"match_mode\": \"EXACT_SET\",\n  \"on_mismatch\": \"FAIL\",\n  \"order\": 1,\n  \"parent_job_id\": \"parent_job_id\",\n  \"task_type\": \"FILE_HEADER_VALIDATOR\"\n}",
+                  "options": {
+                    "raw": { "headerFamily": "json", "language": "json" }
+                  }
+                }
+              },
+              "status": "Bad Request",
+              "code": 400,
+              "header": [{ "key": "Content-Type", "value": "<string>" }],
+              "cookie": [],
+              "_postman_previewlanguage": "json"
+            },
+            {
+              "id": "c69cea13-b9ba-4abd-b634-2047e598067a",
+              "name": "transform_column_values_script_not_javascript",
+              "originalRequest": {
+                "url": {
+                  "path": ["v6", "jobs", ":jobId", "tasks"],
+                  "host": ["{{baseUrl}}"],
+                  "query": [],
+                  "variable": []
+                },
+                "header": [
+                  { "key": "Content-Type", "value": "<string>" },
+                  { "key": "Accept", "value": "<string>" },
+                  {
+                    "description": {
+                      "content": "Added as a part of security scheme: apikey",
+                      "type": "text/plain"
+                    },
+                    "key": "Authorization",
+                    "value": "<API Key>"
+                  }
+                ],
+                "method": "POST",
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n  \"component_ids\": [\n    \"component_id\"\n  ],\n  \"component_references\": [\n    {\n      \"component_id\": \"component_id\",\n      \"socket_names\": [\n        \"socket_name\"\n      ]\n    }\n  ],\n  \"enabled\": true,\n  \"expected_headers\": [\n    \"expected_header\"\n  ],\n  \"match_mode\": \"EXACT_SET\",\n  \"on_mismatch\": \"FAIL\",\n  \"order\": 1,\n  \"parent_job_id\": \"parent_job_id\",\n  \"task_type\": \"FILE_HEADER_VALIDATOR\"\n}",
+                  "options": {
+                    "raw": { "headerFamily": "json", "language": "json" }
+                  }
+                }
+              },
+              "status": "Bad Request",
+              "code": 400,
+              "header": [{ "key": "Content-Type", "value": "<string>" }],
+              "cookie": [],
+              "_postman_previewlanguage": "json"
+            },
+            {
+              "id": "95eef2da-0d57-4206-9bad-1de8bc24feb6",
+              "name": "transform_column_values_script_required",
+              "originalRequest": {
+                "url": {
+                  "path": ["v6", "jobs", ":jobId", "tasks"],
+                  "host": ["{{baseUrl}}"],
+                  "query": [],
+                  "variable": []
+                },
+                "header": [
+                  { "key": "Content-Type", "value": "<string>" },
+                  { "key": "Accept", "value": "<string>" },
+                  {
+                    "description": {
+                      "content": "Added as a part of security scheme: apikey",
+                      "type": "text/plain"
+                    },
+                    "key": "Authorization",
+                    "value": "<API Key>"
+                  }
+                ],
+                "method": "POST",
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n  \"component_ids\": [\n    \"component_id\"\n  ],\n  \"component_references\": [\n    {\n      \"component_id\": \"component_id\",\n      \"socket_names\": [\n        \"socket_name\"\n      ]\n    }\n  ],\n  \"enabled\": true,\n  \"expected_headers\": [\n    \"expected_header\"\n  ],\n  \"match_mode\": \"EXACT_SET\",\n  \"on_mismatch\": \"FAIL\",\n  \"order\": 1,\n  \"parent_job_id\": \"parent_job_id\",\n  \"task_type\": \"FILE_HEADER_VALIDATOR\"\n}",
+                  "options": {
+                    "raw": { "headerFamily": "json", "language": "json" }
+                  }
+                }
+              },
+              "status": "Bad Request",
+              "code": 400,
+              "header": [{ "key": "Content-Type", "value": "<string>" }],
+              "cookie": [],
+              "_postman_previewlanguage": "json"
+            },
+            {
+              "id": "fb8e745f-6183-4274-8a61-81cab67abf86",
+              "name": "transform_column_values_target_column_required",
+              "originalRequest": {
+                "url": {
+                  "path": ["v6", "jobs", ":jobId", "tasks"],
+                  "host": ["{{baseUrl}}"],
+                  "query": [],
+                  "variable": []
+                },
+                "header": [
+                  { "key": "Content-Type", "value": "<string>" },
+                  { "key": "Accept", "value": "<string>" },
+                  {
+                    "description": {
+                      "content": "Added as a part of security scheme: apikey",
+                      "type": "text/plain"
+                    },
+                    "key": "Authorization",
+                    "value": "<API Key>"
+                  }
+                ],
+                "method": "POST",
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n  \"component_ids\": [\n    \"component_id\"\n  ],\n  \"component_references\": [\n    {\n      \"component_id\": \"component_id\",\n      \"socket_names\": [\n        \"socket_name\"\n      ]\n    }\n  ],\n  \"enabled\": true,\n  \"expected_headers\": [\n    \"expected_header\"\n  ],\n  \"match_mode\": \"EXACT_SET\",\n  \"on_mismatch\": \"FAIL\",\n  \"order\": 1,\n  \"parent_job_id\": \"parent_job_id\",\n  \"task_type\": \"FILE_HEADER_VALIDATOR\"\n}",
+                  "options": {
+                    "raw": { "headerFamily": "json", "language": "json" }
+                  }
+                }
+              },
+              "status": "Bad Request",
+              "code": 400,
+              "header": [{ "key": "Content-Type", "value": "<string>" }],
+              "cookie": [],
+              "_postman_previewlanguage": "json"
+            },
+            {
               "id": "f851af79-bf35-47da-9cef-4fd1739e4684",
               "name": "Unauthorized",
               "originalRequest": {
@@ -34183,6 +34553,191 @@
             {
               "id": "12ad3f68-1af5-4471-b983-4c716b96f65a",
               "name": "transform_column_headers_column_mappings_required",
+              "originalRequest": {
+                "url": {
+                  "path": ["v6", "jobs", ":jobId", "tasks", ":taskId"],
+                  "host": ["{{baseUrl}}"],
+                  "query": [],
+                  "variable": []
+                },
+                "header": [
+                  { "key": "Content-Type", "value": "<string>" },
+                  { "key": "Accept", "value": "<string>" },
+                  {
+                    "description": {
+                      "content": "Added as a part of security scheme: apikey",
+                      "type": "text/plain"
+                    },
+                    "key": "Authorization",
+                    "value": "<API Key>"
+                  }
+                ],
+                "method": "PUT",
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n  \"component_ids\": [\n    \"component_id\"\n  ],\n  \"component_references\": [\n    {\n      \"component_id\": \"component_id\",\n      \"socket_names\": [\n        \"socket_name\"\n      ]\n    }\n  ],\n  \"enabled\": true,\n  \"expected_headers\": [\n    \"expected_header\"\n  ],\n  \"match_mode\": \"EXACT_SET\",\n  \"on_mismatch\": \"FAIL\",\n  \"order\": 1,\n  \"parent_job_id\": \"parent_job_id\",\n  \"task_type\": \"FILE_HEADER_VALIDATOR\"\n}",
+                  "options": {
+                    "raw": { "headerFamily": "json", "language": "json" }
+                  }
+                }
+              },
+              "status": "Bad Request",
+              "code": 400,
+              "header": [{ "key": "Content-Type", "value": "<string>" }],
+              "cookie": [],
+              "_postman_previewlanguage": "json"
+            },
+            {
+              "id": "0a0e249d-5c66-494a-b6c5-0a8b80ed4de6",
+              "name": "transform_column_values_null_value_action_required",
+              "originalRequest": {
+                "url": {
+                  "path": ["v6", "jobs", ":jobId", "tasks", ":taskId"],
+                  "host": ["{{baseUrl}}"],
+                  "query": [],
+                  "variable": []
+                },
+                "header": [
+                  { "key": "Content-Type", "value": "<string>" },
+                  { "key": "Accept", "value": "<string>" },
+                  {
+                    "description": {
+                      "content": "Added as a part of security scheme: apikey",
+                      "type": "text/plain"
+                    },
+                    "key": "Authorization",
+                    "value": "<API Key>"
+                  }
+                ],
+                "method": "PUT",
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n  \"component_ids\": [\n    \"component_id\"\n  ],\n  \"component_references\": [\n    {\n      \"component_id\": \"component_id\",\n      \"socket_names\": [\n        \"socket_name\"\n      ]\n    }\n  ],\n  \"enabled\": true,\n  \"expected_headers\": [\n    \"expected_header\"\n  ],\n  \"match_mode\": \"EXACT_SET\",\n  \"on_mismatch\": \"FAIL\",\n  \"order\": 1,\n  \"parent_job_id\": \"parent_job_id\",\n  \"task_type\": \"FILE_HEADER_VALIDATOR\"\n}",
+                  "options": {
+                    "raw": { "headerFamily": "json", "language": "json" }
+                  }
+                }
+              },
+              "status": "Bad Request",
+              "code": 400,
+              "header": [{ "key": "Content-Type", "value": "<string>" }],
+              "cookie": [],
+              "_postman_previewlanguage": "json"
+            },
+            {
+              "id": "b2cd8e13-4935-4b08-88df-9dca8d3a24ec",
+              "name": "transform_column_values_script_invalid",
+              "originalRequest": {
+                "url": {
+                  "path": ["v6", "jobs", ":jobId", "tasks", ":taskId"],
+                  "host": ["{{baseUrl}}"],
+                  "query": [],
+                  "variable": []
+                },
+                "header": [
+                  { "key": "Content-Type", "value": "<string>" },
+                  { "key": "Accept", "value": "<string>" },
+                  {
+                    "description": {
+                      "content": "Added as a part of security scheme: apikey",
+                      "type": "text/plain"
+                    },
+                    "key": "Authorization",
+                    "value": "<API Key>"
+                  }
+                ],
+                "method": "PUT",
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n  \"component_ids\": [\n    \"component_id\"\n  ],\n  \"component_references\": [\n    {\n      \"component_id\": \"component_id\",\n      \"socket_names\": [\n        \"socket_name\"\n      ]\n    }\n  ],\n  \"enabled\": true,\n  \"expected_headers\": [\n    \"expected_header\"\n  ],\n  \"match_mode\": \"EXACT_SET\",\n  \"on_mismatch\": \"FAIL\",\n  \"order\": 1,\n  \"parent_job_id\": \"parent_job_id\",\n  \"task_type\": \"FILE_HEADER_VALIDATOR\"\n}",
+                  "options": {
+                    "raw": { "headerFamily": "json", "language": "json" }
+                  }
+                }
+              },
+              "status": "Bad Request",
+              "code": 400,
+              "header": [{ "key": "Content-Type", "value": "<string>" }],
+              "cookie": [],
+              "_postman_previewlanguage": "json"
+            },
+            {
+              "id": "a5f4ab2a-7bc8-486d-b85e-befc3e83ad5a",
+              "name": "transform_column_values_script_not_javascript",
+              "originalRequest": {
+                "url": {
+                  "path": ["v6", "jobs", ":jobId", "tasks", ":taskId"],
+                  "host": ["{{baseUrl}}"],
+                  "query": [],
+                  "variable": []
+                },
+                "header": [
+                  { "key": "Content-Type", "value": "<string>" },
+                  { "key": "Accept", "value": "<string>" },
+                  {
+                    "description": {
+                      "content": "Added as a part of security scheme: apikey",
+                      "type": "text/plain"
+                    },
+                    "key": "Authorization",
+                    "value": "<API Key>"
+                  }
+                ],
+                "method": "PUT",
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n  \"component_ids\": [\n    \"component_id\"\n  ],\n  \"component_references\": [\n    {\n      \"component_id\": \"component_id\",\n      \"socket_names\": [\n        \"socket_name\"\n      ]\n    }\n  ],\n  \"enabled\": true,\n  \"expected_headers\": [\n    \"expected_header\"\n  ],\n  \"match_mode\": \"EXACT_SET\",\n  \"on_mismatch\": \"FAIL\",\n  \"order\": 1,\n  \"parent_job_id\": \"parent_job_id\",\n  \"task_type\": \"FILE_HEADER_VALIDATOR\"\n}",
+                  "options": {
+                    "raw": { "headerFamily": "json", "language": "json" }
+                  }
+                }
+              },
+              "status": "Bad Request",
+              "code": 400,
+              "header": [{ "key": "Content-Type", "value": "<string>" }],
+              "cookie": [],
+              "_postman_previewlanguage": "json"
+            },
+            {
+              "id": "b6aa6d4a-0953-4e9c-bc29-dd7d6132859c",
+              "name": "transform_column_values_script_required",
+              "originalRequest": {
+                "url": {
+                  "path": ["v6", "jobs", ":jobId", "tasks", ":taskId"],
+                  "host": ["{{baseUrl}}"],
+                  "query": [],
+                  "variable": []
+                },
+                "header": [
+                  { "key": "Content-Type", "value": "<string>" },
+                  { "key": "Accept", "value": "<string>" },
+                  {
+                    "description": {
+                      "content": "Added as a part of security scheme: apikey",
+                      "type": "text/plain"
+                    },
+                    "key": "Authorization",
+                    "value": "<API Key>"
+                  }
+                ],
+                "method": "PUT",
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n  \"component_ids\": [\n    \"component_id\"\n  ],\n  \"component_references\": [\n    {\n      \"component_id\": \"component_id\",\n      \"socket_names\": [\n        \"socket_name\"\n      ]\n    }\n  ],\n  \"enabled\": true,\n  \"expected_headers\": [\n    \"expected_header\"\n  ],\n  \"match_mode\": \"EXACT_SET\",\n  \"on_mismatch\": \"FAIL\",\n  \"order\": 1,\n  \"parent_job_id\": \"parent_job_id\",\n  \"task_type\": \"FILE_HEADER_VALIDATOR\"\n}",
+                  "options": {
+                    "raw": { "headerFamily": "json", "language": "json" }
+                  }
+                }
+              },
+              "status": "Bad Request",
+              "code": 400,
+              "header": [{ "key": "Content-Type", "value": "<string>" }],
+              "cookie": [],
+              "_postman_previewlanguage": "json"
+            },
+            {
+              "id": "a2f9fa87-9697-4ee8-9154-6c0321e25882",
+              "name": "transform_column_values_target_column_required",
               "originalRequest": {
                 "url": {
                   "path": ["v6", "jobs", ":jobId", "tasks", ":taskId"],
@@ -504206,7 +504761,10 @@
               { "key": "Accept", "value": "<string>" }
             ],
             "method": "PATCH",
-            "body": { "mode": "raw", "raw": "non ut Ut" },
+            "body": {
+              "mode": "raw",
+              "raw": "aute cupidatat fugiat proident magna"
+            },
             "auth": null
           },
           "response": [
@@ -504241,7 +504799,10 @@
                   }
                 ],
                 "method": "PATCH",
-                "body": { "mode": "raw", "raw": "non ut Ut" }
+                "body": {
+                  "mode": "raw",
+                  "raw": "aute cupidatat fugiat proident magna"
+                }
               },
               "status": "Bad Request",
               "code": 400,
@@ -504280,7 +504841,10 @@
                   }
                 ],
                 "method": "PATCH",
-                "body": { "mode": "raw", "raw": "non ut Ut" }
+                "body": {
+                  "mode": "raw",
+                  "raw": "aute cupidatat fugiat proident magna"
+                }
               },
               "status": "Bad Request",
               "code": 400,
@@ -504319,7 +504883,10 @@
                   }
                 ],
                 "method": "PATCH",
-                "body": { "mode": "raw", "raw": "non ut Ut" }
+                "body": {
+                  "mode": "raw",
+                  "raw": "aute cupidatat fugiat proident magna"
+                }
               },
               "status": "Bad Request",
               "code": 400,
@@ -504358,7 +504925,10 @@
                   }
                 ],
                 "method": "PATCH",
-                "body": { "mode": "raw", "raw": "non ut Ut" }
+                "body": {
+                  "mode": "raw",
+                  "raw": "aute cupidatat fugiat proident magna"
+                }
               },
               "status": "Bad Request",
               "code": 400,
@@ -504397,7 +504967,10 @@
                   }
                 ],
                 "method": "PATCH",
-                "body": { "mode": "raw", "raw": "non ut Ut" }
+                "body": {
+                  "mode": "raw",
+                  "raw": "aute cupidatat fugiat proident magna"
+                }
               },
               "status": "Bad Request",
               "code": 400,
@@ -504436,7 +505009,10 @@
                   }
                 ],
                 "method": "PATCH",
-                "body": { "mode": "raw", "raw": "non ut Ut" }
+                "body": {
+                  "mode": "raw",
+                  "raw": "aute cupidatat fugiat proident magna"
+                }
               },
               "status": "Bad Request",
               "code": 400,
@@ -504475,7 +505051,10 @@
                   }
                 ],
                 "method": "PATCH",
-                "body": { "mode": "raw", "raw": "non ut Ut" }
+                "body": {
+                  "mode": "raw",
+                  "raw": "aute cupidatat fugiat proident magna"
+                }
               },
               "status": "Bad Request",
               "code": 400,
@@ -504514,7 +505093,10 @@
                   }
                 ],
                 "method": "PATCH",
-                "body": { "mode": "raw", "raw": "non ut Ut" }
+                "body": {
+                  "mode": "raw",
+                  "raw": "aute cupidatat fugiat proident magna"
+                }
               },
               "status": "Bad Request",
               "code": 400,
@@ -504553,7 +505135,10 @@
                   }
                 ],
                 "method": "PATCH",
-                "body": { "mode": "raw", "raw": "non ut Ut" }
+                "body": {
+                  "mode": "raw",
+                  "raw": "aute cupidatat fugiat proident magna"
+                }
               },
               "status": "Bad Request",
               "code": 400,
@@ -504592,7 +505177,10 @@
                   }
                 ],
                 "method": "PATCH",
-                "body": { "mode": "raw", "raw": "non ut Ut" }
+                "body": {
+                  "mode": "raw",
+                  "raw": "aute cupidatat fugiat proident magna"
+                }
               },
               "status": "Bad Request",
               "code": 400,
@@ -504631,7 +505219,10 @@
                   }
                 ],
                 "method": "PATCH",
-                "body": { "mode": "raw", "raw": "non ut Ut" }
+                "body": {
+                  "mode": "raw",
+                  "raw": "aute cupidatat fugiat proident magna"
+                }
               },
               "status": "Bad Request",
               "code": 400,
@@ -504670,7 +505261,10 @@
                   }
                 ],
                 "method": "PATCH",
-                "body": { "mode": "raw", "raw": "non ut Ut" }
+                "body": {
+                  "mode": "raw",
+                  "raw": "aute cupidatat fugiat proident magna"
+                }
               },
               "status": "Unauthorized",
               "code": 401,
@@ -504709,7 +505303,10 @@
                   }
                 ],
                 "method": "PATCH",
-                "body": { "mode": "raw", "raw": "non ut Ut" }
+                "body": {
+                  "mode": "raw",
+                  "raw": "aute cupidatat fugiat proident magna"
+                }
               },
               "status": "Payment Required",
               "code": 402,
@@ -504748,7 +505345,10 @@
                   }
                 ],
                 "method": "PATCH",
-                "body": { "mode": "raw", "raw": "non ut Ut" }
+                "body": {
+                  "mode": "raw",
+                  "raw": "aute cupidatat fugiat proident magna"
+                }
               },
               "status": "Forbidden",
               "code": 403,
@@ -504787,7 +505387,10 @@
                   }
                 ],
                 "method": "PATCH",
-                "body": { "mode": "raw", "raw": "non ut Ut" }
+                "body": {
+                  "mode": "raw",
+                  "raw": "aute cupidatat fugiat proident magna"
+                }
               },
               "status": "Forbidden",
               "code": 403,
@@ -504826,7 +505429,10 @@
                   }
                 ],
                 "method": "PATCH",
-                "body": { "mode": "raw", "raw": "non ut Ut" }
+                "body": {
+                  "mode": "raw",
+                  "raw": "aute cupidatat fugiat proident magna"
+                }
               },
               "status": "Forbidden",
               "code": 403,
@@ -504865,7 +505471,10 @@
                   }
                 ],
                 "method": "PATCH",
-                "body": { "mode": "raw", "raw": "non ut Ut" }
+                "body": {
+                  "mode": "raw",
+                  "raw": "aute cupidatat fugiat proident magna"
+                }
               },
               "status": "Forbidden",
               "code": 403,
@@ -504904,7 +505513,10 @@
                   }
                 ],
                 "method": "PATCH",
-                "body": { "mode": "raw", "raw": "non ut Ut" }
+                "body": {
+                  "mode": "raw",
+                  "raw": "aute cupidatat fugiat proident magna"
+                }
               },
               "status": "Unsupported Media Type",
               "code": 415,
@@ -504943,7 +505555,10 @@
                   }
                 ],
                 "method": "PATCH",
-                "body": { "mode": "raw", "raw": "non ut Ut" }
+                "body": {
+                  "mode": "raw",
+                  "raw": "aute cupidatat fugiat proident magna"
+                }
               },
               "status": "Too Many Requests",
               "code": 429,
@@ -504982,7 +505597,10 @@
                   }
                 ],
                 "method": "PATCH",
-                "body": { "mode": "raw", "raw": "non ut Ut" }
+                "body": {
+                  "mode": "raw",
+                  "raw": "aute cupidatat fugiat proident magna"
+                }
               },
               "status": "Bad Gateway",
               "code": 502,
@@ -505021,7 +505639,10 @@
                   }
                 ],
                 "method": "PATCH",
-                "body": { "mode": "raw", "raw": "non ut Ut" }
+                "body": {
+                  "mode": "raw",
+                  "raw": "aute cupidatat fugiat proident magna"
+                }
               },
               "status": "Bad Gateway",
               "code": 502,

@@ -1,9 +1,6 @@
-import type { ClientContext } from "../ClientContext";
-import type { CommonServices } from "../service/CommonServices";
+import type { DataContext } from "../DataContext";
 import type { NativeMap } from "../../native/collection/NativeMap";
 
-export interface FilterRowsContext {
-    getClientContext(): ClientContext;
-    getCommonServices(): CommonServices;
+export interface FilterRowsContext extends DataContext {
     getRow(): NativeMap<string, unknown>;
 }
