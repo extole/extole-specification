@@ -360998,7 +360998,7 @@
           "request": {
             "name": "Connect a component to an origin",
             "description": {
-              "content": "Sets the origin of a component, and of each matching descendant component, to the current version of another component, so the component can take that origin's later upgrades. The current version is the latest one for a component of the same client, and the published one for a component of another client. An origin the component already has is replaced. When the component already has the same origin at an older version, the request is refused; upgrade the component instead. Each child component of the origin must be present, by component name, at every level, and each matched component must have the same types, install and elements, such as controllers, triggers and flow steps, as its origin component; otherwise the request is refused and the error lists each difference. Each action and trigger is compared with its controller. So a difference in the controller itself, such as its name, also shows as a difference in each of its actions and triggers. A component that would become its own origin is refused too. A child component that the origin does not have is allowed, and its own origin does not change. The request is also refused when the component uses an external element that the client added, such as an audience or a reward supplier. Settings, assets, sockets and facets are not compared. The connect records them as matching the origin's current version, so bring them to that version before you connect; otherwise the next upgrade keeps their old values as client changes. The connect saves the campaign's draft, so publish the campaign for the published version to carry the new origin. Nothing else on the component changes.\n\nFields omitted from the body are left unchanged, except `component_id`, which the request schema marks required and which every request must send.",
+              "content": "Sets the origin of a component, and of each matching descendant component, to the current version of another component, so the component can take that origin's later upgrades. The current version is the latest one for a component of the same client, and the published one for a component of another client. An origin the component already has is replaced. When the component already has the same origin at an older version, the request is refused; upgrade the component instead. Each child component of the origin must be present, by component name, at every level, and each matched component must have the same types, install and elements, such as controllers, triggers and flow steps, as its origin component; otherwise the request is refused and the error lists each difference. Each action and trigger is compared with its controller. So a difference in the controller itself, such as its name, also shows as a difference in each of its actions and triggers. A creative action is also compared by its creative archive's content, API version, classification and theme version, so a component whose creative the client changed is refused until those match the origin's. A creative action that records no archive content matches only another that records none. A component that would become its own origin is refused too. A child component that the origin does not have is allowed, and its own origin does not change. The request is also refused when the component uses an external element that the client added, such as an audience or a reward supplier. Settings, assets, sockets and facets are not compared. The connect records them as matching the origin's current version, so bring them to that version before you connect; otherwise the next upgrade keeps their old values as client changes. The connect saves the campaign's draft, so publish the campaign for the published version to carry the new origin. Nothing else on the component changes.\n\nFields omitted from the body are left unchanged, except `component_id`, which the request schema marks required and which every request must send.",
               "type": "text/plain"
             },
             "url": {
@@ -504761,7 +504761,7 @@
               { "key": "Accept", "value": "<string>" }
             ],
             "method": "PATCH",
-            "body": { "mode": "raw", "raw": "occaecat aliquip labore velit" },
+            "body": { "mode": "raw", "raw": "aliqua" },
             "auth": null
           },
           "response": [
@@ -504796,10 +504796,7 @@
                   }
                 ],
                 "method": "PATCH",
-                "body": {
-                  "mode": "raw",
-                  "raw": "occaecat aliquip labore velit"
-                }
+                "body": { "mode": "raw", "raw": "aliqua" }
               },
               "status": "Bad Request",
               "code": 400,
@@ -504838,10 +504835,7 @@
                   }
                 ],
                 "method": "PATCH",
-                "body": {
-                  "mode": "raw",
-                  "raw": "occaecat aliquip labore velit"
-                }
+                "body": { "mode": "raw", "raw": "aliqua" }
               },
               "status": "Bad Request",
               "code": 400,
@@ -504880,10 +504874,7 @@
                   }
                 ],
                 "method": "PATCH",
-                "body": {
-                  "mode": "raw",
-                  "raw": "occaecat aliquip labore velit"
-                }
+                "body": { "mode": "raw", "raw": "aliqua" }
               },
               "status": "Bad Request",
               "code": 400,
@@ -504922,10 +504913,7 @@
                   }
                 ],
                 "method": "PATCH",
-                "body": {
-                  "mode": "raw",
-                  "raw": "occaecat aliquip labore velit"
-                }
+                "body": { "mode": "raw", "raw": "aliqua" }
               },
               "status": "Bad Request",
               "code": 400,
@@ -504964,10 +504952,7 @@
                   }
                 ],
                 "method": "PATCH",
-                "body": {
-                  "mode": "raw",
-                  "raw": "occaecat aliquip labore velit"
-                }
+                "body": { "mode": "raw", "raw": "aliqua" }
               },
               "status": "Bad Request",
               "code": 400,
@@ -505006,10 +504991,7 @@
                   }
                 ],
                 "method": "PATCH",
-                "body": {
-                  "mode": "raw",
-                  "raw": "occaecat aliquip labore velit"
-                }
+                "body": { "mode": "raw", "raw": "aliqua" }
               },
               "status": "Bad Request",
               "code": 400,
@@ -505048,10 +505030,7 @@
                   }
                 ],
                 "method": "PATCH",
-                "body": {
-                  "mode": "raw",
-                  "raw": "occaecat aliquip labore velit"
-                }
+                "body": { "mode": "raw", "raw": "aliqua" }
               },
               "status": "Bad Request",
               "code": 400,
@@ -505090,10 +505069,7 @@
                   }
                 ],
                 "method": "PATCH",
-                "body": {
-                  "mode": "raw",
-                  "raw": "occaecat aliquip labore velit"
-                }
+                "body": { "mode": "raw", "raw": "aliqua" }
               },
               "status": "Bad Request",
               "code": 400,
@@ -505132,10 +505108,7 @@
                   }
                 ],
                 "method": "PATCH",
-                "body": {
-                  "mode": "raw",
-                  "raw": "occaecat aliquip labore velit"
-                }
+                "body": { "mode": "raw", "raw": "aliqua" }
               },
               "status": "Bad Request",
               "code": 400,
@@ -505174,10 +505147,7 @@
                   }
                 ],
                 "method": "PATCH",
-                "body": {
-                  "mode": "raw",
-                  "raw": "occaecat aliquip labore velit"
-                }
+                "body": { "mode": "raw", "raw": "aliqua" }
               },
               "status": "Bad Request",
               "code": 400,
@@ -505216,10 +505186,7 @@
                   }
                 ],
                 "method": "PATCH",
-                "body": {
-                  "mode": "raw",
-                  "raw": "occaecat aliquip labore velit"
-                }
+                "body": { "mode": "raw", "raw": "aliqua" }
               },
               "status": "Bad Request",
               "code": 400,
@@ -505258,10 +505225,7 @@
                   }
                 ],
                 "method": "PATCH",
-                "body": {
-                  "mode": "raw",
-                  "raw": "occaecat aliquip labore velit"
-                }
+                "body": { "mode": "raw", "raw": "aliqua" }
               },
               "status": "Unauthorized",
               "code": 401,
@@ -505300,10 +505264,7 @@
                   }
                 ],
                 "method": "PATCH",
-                "body": {
-                  "mode": "raw",
-                  "raw": "occaecat aliquip labore velit"
-                }
+                "body": { "mode": "raw", "raw": "aliqua" }
               },
               "status": "Payment Required",
               "code": 402,
@@ -505342,10 +505303,7 @@
                   }
                 ],
                 "method": "PATCH",
-                "body": {
-                  "mode": "raw",
-                  "raw": "occaecat aliquip labore velit"
-                }
+                "body": { "mode": "raw", "raw": "aliqua" }
               },
               "status": "Forbidden",
               "code": 403,
@@ -505384,10 +505342,7 @@
                   }
                 ],
                 "method": "PATCH",
-                "body": {
-                  "mode": "raw",
-                  "raw": "occaecat aliquip labore velit"
-                }
+                "body": { "mode": "raw", "raw": "aliqua" }
               },
               "status": "Forbidden",
               "code": 403,
@@ -505426,10 +505381,7 @@
                   }
                 ],
                 "method": "PATCH",
-                "body": {
-                  "mode": "raw",
-                  "raw": "occaecat aliquip labore velit"
-                }
+                "body": { "mode": "raw", "raw": "aliqua" }
               },
               "status": "Forbidden",
               "code": 403,
@@ -505468,10 +505420,7 @@
                   }
                 ],
                 "method": "PATCH",
-                "body": {
-                  "mode": "raw",
-                  "raw": "occaecat aliquip labore velit"
-                }
+                "body": { "mode": "raw", "raw": "aliqua" }
               },
               "status": "Forbidden",
               "code": 403,
@@ -505510,10 +505459,7 @@
                   }
                 ],
                 "method": "PATCH",
-                "body": {
-                  "mode": "raw",
-                  "raw": "occaecat aliquip labore velit"
-                }
+                "body": { "mode": "raw", "raw": "aliqua" }
               },
               "status": "Unsupported Media Type",
               "code": 415,
@@ -505552,10 +505498,7 @@
                   }
                 ],
                 "method": "PATCH",
-                "body": {
-                  "mode": "raw",
-                  "raw": "occaecat aliquip labore velit"
-                }
+                "body": { "mode": "raw", "raw": "aliqua" }
               },
               "status": "Too Many Requests",
               "code": 429,
@@ -505594,10 +505537,7 @@
                   }
                 ],
                 "method": "PATCH",
-                "body": {
-                  "mode": "raw",
-                  "raw": "occaecat aliquip labore velit"
-                }
+                "body": { "mode": "raw", "raw": "aliqua" }
               },
               "status": "Bad Gateway",
               "code": 502,
@@ -505636,10 +505576,7 @@
                   }
                 ],
                 "method": "PATCH",
-                "body": {
-                  "mode": "raw",
-                  "raw": "occaecat aliquip labore velit"
-                }
+                "body": { "mode": "raw", "raw": "aliqua" }
               },
               "status": "Bad Gateway",
               "code": 502,
