@@ -92627,6 +92627,43 @@
               "_postman_previewlanguage": "json"
             },
             {
+              "id": "fa93e85f-9bc1-4daa-9957-6c86d5dd15f3",
+              "name": "external_element_duplicate_refused",
+              "originalRequest": {
+                "url": {
+                  "path": ["v2", "campaigns", ":campaignId", "duplicate"],
+                  "host": ["{{baseUrl}}"],
+                  "query": [],
+                  "variable": []
+                },
+                "header": [
+                  { "key": "Content-Type", "value": "<string>" },
+                  { "key": "Accept", "value": "<string>" },
+                  {
+                    "description": {
+                      "content": "Added as a part of security scheme: apikey",
+                      "type": "text/plain"
+                    },
+                    "key": "Authorization",
+                    "value": "<API Key>"
+                  }
+                ],
+                "method": "POST",
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n  \"description\": \"description\",\n  \"message\": \"message\",\n  \"name\": \"name\",\n  \"program_label\": \"program_label\"\n}",
+                  "options": {
+                    "raw": { "headerFamily": "json", "language": "json" }
+                  }
+                }
+              },
+              "status": "Bad Request",
+              "code": 400,
+              "header": [{ "key": "Content-Type", "value": "<string>" }],
+              "cookie": [],
+              "_postman_previewlanguage": "json"
+            },
+            {
               "id": "a8f07137-2164-41bf-b1bd-5887df89335c",
               "name": "external_element_is_referenced_by_active_configuration",
               "originalRequest": {
@@ -309737,6 +309774,43 @@
               "_postman_previewlanguage": "json"
             },
             {
+              "id": "435f7df3-3a4e-4df2-945d-101ed2914225",
+              "name": "external_element_duplicate_refused",
+              "originalRequest": {
+                "url": {
+                  "path": ["v1", "components", ":component_id", "duplicate"],
+                  "host": ["{{baseUrl}}"],
+                  "query": [],
+                  "variable": []
+                },
+                "header": [
+                  { "key": "Content-Type", "value": "<string>" },
+                  { "key": "Accept", "value": "<string>" },
+                  {
+                    "description": {
+                      "content": "Added as a part of security scheme: apikey",
+                      "type": "text/plain"
+                    },
+                    "key": "Authorization",
+                    "value": "<API Key>"
+                  }
+                ],
+                "method": "POST",
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n  \"anchors\": [\n    {\n      \"source_element_id\": \"source_element_id\",\n      \"target_element_id\": \"target_element_id\"\n    }\n  ],\n  \"component_display_name\": \"component_display_name\",\n  \"component_ids\": [\n    \"component_id\"\n  ],\n  \"component_name\": \"component_name\",\n  \"component_references\": [\n    {\n      \"component_id\": \"component_id\",\n      \"socket_names\": [\n        \"socket_name\"\n      ]\n    }\n  ],\n  \"description\": \"description\",\n  \"tags\": [\n    \"tag\"\n  ],\n  \"target_campaign_id\": \"target_campaign_id\",\n  \"target_component_absolute_name\": \"target_component_absolute_name\",\n  \"target_setting_name\": \"target_setting_name\",\n  \"target_socket_name\": \"target_socket_name\",\n  \"type\": \"type\",\n  \"types\": [\n    \"type\"\n  ],\n  \"variables\": [\n    {\n      \"description\": \"description\",\n      \"display_name\": \"display_name\",\n      \"name\": \"name\",\n      \"priority\": \"10\",\n      \"source\": \"INHERITED\",\n      \"tags\": [\n        \"tag\"\n      ],\n      \"type\": \"ADMIN_ICON\",\n      \"values\": {\n        \"values_key\": {}\n      }\n    }\n  ]\n}",
+                  "options": {
+                    "raw": { "headerFamily": "json", "language": "json" }
+                  }
+                }
+              },
+              "status": "Bad Request",
+              "code": 400,
+              "header": [{ "key": "Content-Type", "value": "<string>" }],
+              "cookie": [],
+              "_postman_previewlanguage": "json"
+            },
+            {
               "id": "b7c80fd5-b436-49d0-a26e-0651a20eea4e",
               "name": "external_element_is_referenced_by_active_configuration",
               "originalRequest": {
@@ -339374,6 +339448,50 @@
               "_postman_previewlanguage": "json"
             },
             {
+              "id": "f6c23811-d0d7-44b4-a7d1-6ab351d48677",
+              "name": "external_element_duplicate_refused",
+              "originalRequest": {
+                "url": {
+                  "path": [
+                    "v1",
+                    "components",
+                    ":component_id",
+                    "settings",
+                    ":setting_name",
+                    "add-component"
+                  ],
+                  "host": ["{{baseUrl}}"],
+                  "query": [],
+                  "variable": []
+                },
+                "header": [
+                  { "key": "Content-Type", "value": "<string>" },
+                  { "key": "Accept", "value": "<string>" },
+                  {
+                    "description": {
+                      "content": "Added as a part of security scheme: apikey",
+                      "type": "text/plain"
+                    },
+                    "key": "Authorization",
+                    "value": "<API Key>"
+                  }
+                ],
+                "method": "POST",
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n  \"component_display_name\": \"component_display_name\",\n  \"settings\": [\n    {\n      \"description\": \"description\",\n      \"display_name\": \"display_name\",\n      \"name\": \"name\",\n      \"priority\": \"10\",\n      \"source\": \"INHERITED\",\n      \"tags\": [\n        \"tag\"\n      ],\n      \"type\": \"ADMIN_ICON\",\n      \"values\": {\n        \"values_key\": {}\n      }\n    }\n  ],\n  \"source_component_id\": \"source_component_id\"\n}",
+                  "options": {
+                    "raw": { "headerFamily": "json", "language": "json" }
+                  }
+                }
+              },
+              "status": "Bad Request",
+              "code": 400,
+              "header": [{ "key": "Content-Type", "value": "<string>" }],
+              "cookie": [],
+              "_postman_previewlanguage": "json"
+            },
+            {
               "id": "c0d84818-3a70-4299-b4a1-e1d049d814ed",
               "name": "external_element_is_referenced_by_active_configuration",
               "originalRequest": {
@@ -348725,6 +348843,43 @@
               "_postman_previewlanguage": "json"
             },
             {
+              "id": "8253cdcf-3f26-4f32-b14f-d7ff46c931d4",
+              "name": "component_external_element_refused",
+              "originalRequest": {
+                "url": {
+                  "path": ["v2", "components", ":component_id", "duplicate"],
+                  "host": ["{{baseUrl}}"],
+                  "query": [],
+                  "variable": []
+                },
+                "header": [
+                  { "key": "Content-Type", "value": "<string>" },
+                  { "key": "Accept", "value": "<string>" },
+                  {
+                    "description": {
+                      "content": "Added as a part of security scheme: apikey",
+                      "type": "text/plain"
+                    },
+                    "key": "Authorization",
+                    "value": "<API Key>"
+                  }
+                ],
+                "method": "POST",
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n  \"overrides\": {\n    \"components\": {\n      \".roles/advocate.flows/share\": {\n        \"settings\": [\n          {\n            \"name\": \"cta\",\n            \"values\": {\n              \"default\": \"Share now\"\n            }\n          }\n        ]\n      }\n    },\n    \"display_name\": \"Referral Program\",\n    \"name\": \"referral\",\n    \"settings\": [\n      {\n        \"name\": \"headline\",\n        \"remove_values\": [\n          \"fr\"\n        ],\n        \"values\": {\n          \"default\": \"Invite a friend\",\n          \"es\": \"Invita a un amigo\"\n        }\n      }\n    ]\n  },\n  \"target_component_path\": \"7276515999902863419\",\n  \"target_socket_name\": \"placements\"\n}",
+                  "options": {
+                    "raw": { "headerFamily": "json", "language": "json" }
+                  }
+                }
+              },
+              "status": "Bad Request",
+              "code": 400,
+              "header": [{ "key": "Content-Type", "value": "<string>" }],
+              "cookie": [],
+              "_postman_previewlanguage": "json"
+            },
+            {
               "id": "79acf120-783a-4346-8c3d-091efea6f1a1",
               "name": "component_install_failed",
               "originalRequest": {
@@ -350085,6 +350240,49 @@
             {
               "id": "fab95adb-33e6-446b-a07d-ec24accf1308",
               "name": "component_concurrent_update",
+              "originalRequest": {
+                "url": {
+                  "path": [
+                    "v2",
+                    "components",
+                    ":component_path",
+                    "-",
+                    "duplicate"
+                  ],
+                  "host": ["{{baseUrl}}"],
+                  "query": [],
+                  "variable": []
+                },
+                "header": [
+                  { "key": "Content-Type", "value": "<string>" },
+                  { "key": "Accept", "value": "<string>" },
+                  {
+                    "description": {
+                      "content": "Added as a part of security scheme: apikey",
+                      "type": "text/plain"
+                    },
+                    "key": "Authorization",
+                    "value": "<API Key>"
+                  }
+                ],
+                "method": "POST",
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n  \"overrides\": {\n    \"components\": {\n      \".roles/advocate.flows/share\": {\n        \"settings\": [\n          {\n            \"name\": \"cta\",\n            \"values\": {\n              \"default\": \"Share now\"\n            }\n          }\n        ]\n      }\n    },\n    \"display_name\": \"Referral Program\",\n    \"name\": \"referral\",\n    \"settings\": [\n      {\n        \"name\": \"headline\",\n        \"remove_values\": [\n          \"fr\"\n        ],\n        \"values\": {\n          \"default\": \"Invite a friend\",\n          \"es\": \"Invita a un amigo\"\n        }\n      }\n    ]\n  },\n  \"target_component_path\": \"7276515999902863419\",\n  \"target_socket_name\": \"placements\"\n}",
+                  "options": {
+                    "raw": { "headerFamily": "json", "language": "json" }
+                  }
+                }
+              },
+              "status": "Bad Request",
+              "code": 400,
+              "header": [{ "key": "Content-Type", "value": "<string>" }],
+              "cookie": [],
+              "_postman_previewlanguage": "json"
+            },
+            {
+              "id": "d2292618-7068-4a09-9960-6f0fded74a52",
+              "name": "component_external_element_refused",
               "originalRequest": {
                 "url": {
                   "path": [
@@ -505387,7 +505585,7 @@
               { "key": "Accept", "value": "<string>" }
             ],
             "method": "PATCH",
-            "body": { "mode": "raw", "raw": "offici" },
+            "body": { "mode": "raw", "raw": "enim eu minim" },
             "auth": null
           },
           "response": [
@@ -505422,7 +505620,7 @@
                   }
                 ],
                 "method": "PATCH",
-                "body": { "mode": "raw", "raw": "offici" }
+                "body": { "mode": "raw", "raw": "enim eu minim" }
               },
               "status": "Bad Request",
               "code": 400,
@@ -505461,7 +505659,7 @@
                   }
                 ],
                 "method": "PATCH",
-                "body": { "mode": "raw", "raw": "offici" }
+                "body": { "mode": "raw", "raw": "enim eu minim" }
               },
               "status": "Bad Request",
               "code": 400,
@@ -505500,7 +505698,7 @@
                   }
                 ],
                 "method": "PATCH",
-                "body": { "mode": "raw", "raw": "offici" }
+                "body": { "mode": "raw", "raw": "enim eu minim" }
               },
               "status": "Bad Request",
               "code": 400,
@@ -505539,7 +505737,7 @@
                   }
                 ],
                 "method": "PATCH",
-                "body": { "mode": "raw", "raw": "offici" }
+                "body": { "mode": "raw", "raw": "enim eu minim" }
               },
               "status": "Bad Request",
               "code": 400,
@@ -505578,7 +505776,7 @@
                   }
                 ],
                 "method": "PATCH",
-                "body": { "mode": "raw", "raw": "offici" }
+                "body": { "mode": "raw", "raw": "enim eu minim" }
               },
               "status": "Bad Request",
               "code": 400,
@@ -505617,7 +505815,7 @@
                   }
                 ],
                 "method": "PATCH",
-                "body": { "mode": "raw", "raw": "offici" }
+                "body": { "mode": "raw", "raw": "enim eu minim" }
               },
               "status": "Bad Request",
               "code": 400,
@@ -505656,7 +505854,7 @@
                   }
                 ],
                 "method": "PATCH",
-                "body": { "mode": "raw", "raw": "offici" }
+                "body": { "mode": "raw", "raw": "enim eu minim" }
               },
               "status": "Bad Request",
               "code": 400,
@@ -505695,7 +505893,7 @@
                   }
                 ],
                 "method": "PATCH",
-                "body": { "mode": "raw", "raw": "offici" }
+                "body": { "mode": "raw", "raw": "enim eu minim" }
               },
               "status": "Bad Request",
               "code": 400,
@@ -505734,7 +505932,7 @@
                   }
                 ],
                 "method": "PATCH",
-                "body": { "mode": "raw", "raw": "offici" }
+                "body": { "mode": "raw", "raw": "enim eu minim" }
               },
               "status": "Bad Request",
               "code": 400,
@@ -505773,7 +505971,7 @@
                   }
                 ],
                 "method": "PATCH",
-                "body": { "mode": "raw", "raw": "offici" }
+                "body": { "mode": "raw", "raw": "enim eu minim" }
               },
               "status": "Bad Request",
               "code": 400,
@@ -505812,7 +506010,7 @@
                   }
                 ],
                 "method": "PATCH",
-                "body": { "mode": "raw", "raw": "offici" }
+                "body": { "mode": "raw", "raw": "enim eu minim" }
               },
               "status": "Bad Request",
               "code": 400,
@@ -505851,7 +506049,7 @@
                   }
                 ],
                 "method": "PATCH",
-                "body": { "mode": "raw", "raw": "offici" }
+                "body": { "mode": "raw", "raw": "enim eu minim" }
               },
               "status": "Unauthorized",
               "code": 401,
@@ -505890,7 +506088,7 @@
                   }
                 ],
                 "method": "PATCH",
-                "body": { "mode": "raw", "raw": "offici" }
+                "body": { "mode": "raw", "raw": "enim eu minim" }
               },
               "status": "Payment Required",
               "code": 402,
@@ -505929,7 +506127,7 @@
                   }
                 ],
                 "method": "PATCH",
-                "body": { "mode": "raw", "raw": "offici" }
+                "body": { "mode": "raw", "raw": "enim eu minim" }
               },
               "status": "Forbidden",
               "code": 403,
@@ -505968,7 +506166,7 @@
                   }
                 ],
                 "method": "PATCH",
-                "body": { "mode": "raw", "raw": "offici" }
+                "body": { "mode": "raw", "raw": "enim eu minim" }
               },
               "status": "Forbidden",
               "code": 403,
@@ -506007,7 +506205,7 @@
                   }
                 ],
                 "method": "PATCH",
-                "body": { "mode": "raw", "raw": "offici" }
+                "body": { "mode": "raw", "raw": "enim eu minim" }
               },
               "status": "Forbidden",
               "code": 403,
@@ -506046,7 +506244,7 @@
                   }
                 ],
                 "method": "PATCH",
-                "body": { "mode": "raw", "raw": "offici" }
+                "body": { "mode": "raw", "raw": "enim eu minim" }
               },
               "status": "Forbidden",
               "code": 403,
@@ -506085,7 +506283,7 @@
                   }
                 ],
                 "method": "PATCH",
-                "body": { "mode": "raw", "raw": "offici" }
+                "body": { "mode": "raw", "raw": "enim eu minim" }
               },
               "status": "Unsupported Media Type",
               "code": 415,
@@ -506124,7 +506322,7 @@
                   }
                 ],
                 "method": "PATCH",
-                "body": { "mode": "raw", "raw": "offici" }
+                "body": { "mode": "raw", "raw": "enim eu minim" }
               },
               "status": "Too Many Requests",
               "code": 429,
@@ -506163,7 +506361,7 @@
                   }
                 ],
                 "method": "PATCH",
-                "body": { "mode": "raw", "raw": "offici" }
+                "body": { "mode": "raw", "raw": "enim eu minim" }
               },
               "status": "Bad Gateway",
               "code": 502,
@@ -506202,7 +506400,7 @@
                   }
                 ],
                 "method": "PATCH",
-                "body": { "mode": "raw", "raw": "offici" }
+                "body": { "mode": "raw", "raw": "enim eu minim" }
               },
               "status": "Bad Gateway",
               "code": 502,
