@@ -14,6 +14,11 @@ export interface DateService {
     parse(format: string, date: string): NativeDate;
     /**
      * @throws {InvalidDateException}
+     * @throws {InvalidTimezoneException}
+     */
+    reformatDate(date: string, inputFormat: string, timezone: string): string;
+    /**
+     * @throws {InvalidDateException}
      */
     toClientTimezone(dateTime: string): string;
     /**
