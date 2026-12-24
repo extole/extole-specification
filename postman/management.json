@@ -64641,55 +64641,6 @@
               "_postman_previewlanguage": "json"
             },
             {
-              "id": "eedb2c40-f661-4330-9c5a-802267a05090",
-              "name": "campaign_build_failed",
-              "originalRequest": {
-                "url": {
-                  "path": ["v2", "campaigns", "built"],
-                  "host": ["{{baseUrl}}"],
-                  "query": [
-                    {
-                      "disabled": false,
-                      "description": { "content": "", "type": "text/plain" },
-                      "key": "version",
-                      "value": "<string>"
-                    },
-                    {
-                      "disabled": false,
-                      "description": { "content": "", "type": "text/plain" },
-                      "key": "reward_supplier_id",
-                      "value": "<string>"
-                    },
-                    {
-                      "disabled": false,
-                      "description": { "content": "", "type": "text/plain" },
-                      "key": "program_label",
-                      "value": "<string>"
-                    }
-                  ],
-                  "variable": []
-                },
-                "header": [
-                  { "key": "Accept", "value": "<string>" },
-                  {
-                    "description": {
-                      "content": "Added as a part of security scheme: apikey",
-                      "type": "text/plain"
-                    },
-                    "key": "Authorization",
-                    "value": "<API Key>"
-                  }
-                ],
-                "method": "GET",
-                "body": {}
-              },
-              "status": "Bad Request",
-              "code": 400,
-              "header": [{ "key": "Content-Type", "value": "<string>" }],
-              "cookie": [],
-              "_postman_previewlanguage": "json"
-            },
-            {
               "id": "02f8f0e8-a18e-46a2-9a1c-c38044144a9f",
               "name": "campaign_concurrent_update",
               "originalRequest": {
@@ -64935,400 +64886,8 @@
               "_postman_previewlanguage": "json"
             },
             {
-              "id": "96234985-84c7-4979-b6aa-d94c0862151a",
-              "name": "component_operation_code_sample_invalid",
-              "originalRequest": {
-                "url": {
-                  "path": ["v2", "campaigns", "built"],
-                  "host": ["{{baseUrl}}"],
-                  "query": [
-                    {
-                      "disabled": false,
-                      "description": { "content": "", "type": "text/plain" },
-                      "key": "version",
-                      "value": "<string>"
-                    },
-                    {
-                      "disabled": false,
-                      "description": { "content": "", "type": "text/plain" },
-                      "key": "reward_supplier_id",
-                      "value": "<string>"
-                    },
-                    {
-                      "disabled": false,
-                      "description": { "content": "", "type": "text/plain" },
-                      "key": "program_label",
-                      "value": "<string>"
-                    }
-                  ],
-                  "variable": []
-                },
-                "header": [
-                  { "key": "Accept", "value": "<string>" },
-                  {
-                    "description": {
-                      "content": "Added as a part of security scheme: apikey",
-                      "type": "text/plain"
-                    },
-                    "key": "Authorization",
-                    "value": "<API Key>"
-                  }
-                ],
-                "method": "GET",
-                "body": {}
-              },
-              "status": "Bad Request",
-              "code": 400,
-              "header": [{ "key": "Content-Type", "value": "<string>" }],
-              "cookie": [],
-              "_postman_previewlanguage": "json"
-            },
-            {
-              "id": "61d565a8-9ef6-4c3b-80a7-00c1d3e4fb7c",
-              "name": "component_operation_parameter_invalid",
-              "originalRequest": {
-                "url": {
-                  "path": ["v2", "campaigns", "built"],
-                  "host": ["{{baseUrl}}"],
-                  "query": [
-                    {
-                      "disabled": false,
-                      "description": { "content": "", "type": "text/plain" },
-                      "key": "version",
-                      "value": "<string>"
-                    },
-                    {
-                      "disabled": false,
-                      "description": { "content": "", "type": "text/plain" },
-                      "key": "reward_supplier_id",
-                      "value": "<string>"
-                    },
-                    {
-                      "disabled": false,
-                      "description": { "content": "", "type": "text/plain" },
-                      "key": "program_label",
-                      "value": "<string>"
-                    }
-                  ],
-                  "variable": []
-                },
-                "header": [
-                  { "key": "Accept", "value": "<string>" },
-                  {
-                    "description": {
-                      "content": "Added as a part of security scheme: apikey",
-                      "type": "text/plain"
-                    },
-                    "key": "Authorization",
-                    "value": "<API Key>"
-                  }
-                ],
-                "method": "GET",
-                "body": {}
-              },
-              "status": "Bad Request",
-              "code": 400,
-              "header": [{ "key": "Content-Type", "value": "<string>" }],
-              "cookie": [],
-              "_postman_previewlanguage": "json"
-            },
-            {
-              "id": "5416b0fe-ed08-499c-a114-c8b6d7b791b6",
-              "name": "component_operation_path_malformed",
-              "originalRequest": {
-                "url": {
-                  "path": ["v2", "campaigns", "built"],
-                  "host": ["{{baseUrl}}"],
-                  "query": [
-                    {
-                      "disabled": false,
-                      "description": { "content": "", "type": "text/plain" },
-                      "key": "version",
-                      "value": "<string>"
-                    },
-                    {
-                      "disabled": false,
-                      "description": { "content": "", "type": "text/plain" },
-                      "key": "reward_supplier_id",
-                      "value": "<string>"
-                    },
-                    {
-                      "disabled": false,
-                      "description": { "content": "", "type": "text/plain" },
-                      "key": "program_label",
-                      "value": "<string>"
-                    }
-                  ],
-                  "variable": []
-                },
-                "header": [
-                  { "key": "Accept", "value": "<string>" },
-                  {
-                    "description": {
-                      "content": "Added as a part of security scheme: apikey",
-                      "type": "text/plain"
-                    },
-                    "key": "Authorization",
-                    "value": "<API Key>"
-                  }
-                ],
-                "method": "GET",
-                "body": {}
-              },
-              "status": "Bad Request",
-              "code": 400,
-              "header": [{ "key": "Content-Type", "value": "<string>" }],
-              "cookie": [],
-              "_postman_previewlanguage": "json"
-            },
-            {
-              "id": "c5f7057e-cdb8-4028-bac1-41d7a4592a87",
-              "name": "component_operation_path_missing",
-              "originalRequest": {
-                "url": {
-                  "path": ["v2", "campaigns", "built"],
-                  "host": ["{{baseUrl}}"],
-                  "query": [
-                    {
-                      "disabled": false,
-                      "description": { "content": "", "type": "text/plain" },
-                      "key": "version",
-                      "value": "<string>"
-                    },
-                    {
-                      "disabled": false,
-                      "description": { "content": "", "type": "text/plain" },
-                      "key": "reward_supplier_id",
-                      "value": "<string>"
-                    },
-                    {
-                      "disabled": false,
-                      "description": { "content": "", "type": "text/plain" },
-                      "key": "program_label",
-                      "value": "<string>"
-                    }
-                  ],
-                  "variable": []
-                },
-                "header": [
-                  { "key": "Accept", "value": "<string>" },
-                  {
-                    "description": {
-                      "content": "Added as a part of security scheme: apikey",
-                      "type": "text/plain"
-                    },
-                    "key": "Authorization",
-                    "value": "<API Key>"
-                  }
-                ],
-                "method": "GET",
-                "body": {}
-              },
-              "status": "Bad Request",
-              "code": 400,
-              "header": [{ "key": "Content-Type", "value": "<string>" }],
-              "cookie": [],
-              "_postman_previewlanguage": "json"
-            },
-            {
-              "id": "f1bcbb6b-b15f-4e5e-9e8e-4b1a30aa5cdf",
-              "name": "component_operation_schema_invalid",
-              "originalRequest": {
-                "url": {
-                  "path": ["v2", "campaigns", "built"],
-                  "host": ["{{baseUrl}}"],
-                  "query": [
-                    {
-                      "disabled": false,
-                      "description": { "content": "", "type": "text/plain" },
-                      "key": "version",
-                      "value": "<string>"
-                    },
-                    {
-                      "disabled": false,
-                      "description": { "content": "", "type": "text/plain" },
-                      "key": "reward_supplier_id",
-                      "value": "<string>"
-                    },
-                    {
-                      "disabled": false,
-                      "description": { "content": "", "type": "text/plain" },
-                      "key": "program_label",
-                      "value": "<string>"
-                    }
-                  ],
-                  "variable": []
-                },
-                "header": [
-                  { "key": "Accept", "value": "<string>" },
-                  {
-                    "description": {
-                      "content": "Added as a part of security scheme: apikey",
-                      "type": "text/plain"
-                    },
-                    "key": "Authorization",
-                    "value": "<API Key>"
-                  }
-                ],
-                "method": "GET",
-                "body": {}
-              },
-              "status": "Bad Request",
-              "code": 400,
-              "header": [{ "key": "Content-Type", "value": "<string>" }],
-              "cookie": [],
-              "_postman_previewlanguage": "json"
-            },
-            {
-              "id": "4a43ff57-b6f5-433f-aee1-43baefe80d5c",
-              "name": "component_operation_schema_too_large",
-              "originalRequest": {
-                "url": {
-                  "path": ["v2", "campaigns", "built"],
-                  "host": ["{{baseUrl}}"],
-                  "query": [
-                    {
-                      "disabled": false,
-                      "description": { "content": "", "type": "text/plain" },
-                      "key": "version",
-                      "value": "<string>"
-                    },
-                    {
-                      "disabled": false,
-                      "description": { "content": "", "type": "text/plain" },
-                      "key": "reward_supplier_id",
-                      "value": "<string>"
-                    },
-                    {
-                      "disabled": false,
-                      "description": { "content": "", "type": "text/plain" },
-                      "key": "program_label",
-                      "value": "<string>"
-                    }
-                  ],
-                  "variable": []
-                },
-                "header": [
-                  { "key": "Accept", "value": "<string>" },
-                  {
-                    "description": {
-                      "content": "Added as a part of security scheme: apikey",
-                      "type": "text/plain"
-                    },
-                    "key": "Authorization",
-                    "value": "<API Key>"
-                  }
-                ],
-                "method": "GET",
-                "body": {}
-              },
-              "status": "Bad Request",
-              "code": 400,
-              "header": [{ "key": "Content-Type", "value": "<string>" }],
-              "cookie": [],
-              "_postman_previewlanguage": "json"
-            },
-            {
-              "id": "99ded6c7-ba1b-4a7b-b95c-c16c27434962",
-              "name": "controller_state_misconfiguration",
-              "originalRequest": {
-                "url": {
-                  "path": ["v2", "campaigns", "built"],
-                  "host": ["{{baseUrl}}"],
-                  "query": [
-                    {
-                      "disabled": false,
-                      "description": { "content": "", "type": "text/plain" },
-                      "key": "version",
-                      "value": "<string>"
-                    },
-                    {
-                      "disabled": false,
-                      "description": { "content": "", "type": "text/plain" },
-                      "key": "reward_supplier_id",
-                      "value": "<string>"
-                    },
-                    {
-                      "disabled": false,
-                      "description": { "content": "", "type": "text/plain" },
-                      "key": "program_label",
-                      "value": "<string>"
-                    }
-                  ],
-                  "variable": []
-                },
-                "header": [
-                  { "key": "Accept", "value": "<string>" },
-                  {
-                    "description": {
-                      "content": "Added as a part of security scheme: apikey",
-                      "type": "text/plain"
-                    },
-                    "key": "Authorization",
-                    "value": "<API Key>"
-                  }
-                ],
-                "method": "GET",
-                "body": {}
-              },
-              "status": "Bad Request",
-              "code": 400,
-              "header": [{ "key": "Content-Type", "value": "<string>" }],
-              "cookie": [],
-              "_postman_previewlanguage": "json"
-            },
-            {
               "id": "43fdd3d3-543f-4ad2-94d9-8953aaf56281",
               "name": "date_invalid",
-              "originalRequest": {
-                "url": {
-                  "path": ["v2", "campaigns", "built"],
-                  "host": ["{{baseUrl}}"],
-                  "query": [
-                    {
-                      "disabled": false,
-                      "description": { "content": "", "type": "text/plain" },
-                      "key": "version",
-                      "value": "<string>"
-                    },
-                    {
-                      "disabled": false,
-                      "description": { "content": "", "type": "text/plain" },
-                      "key": "reward_supplier_id",
-                      "value": "<string>"
-                    },
-                    {
-                      "disabled": false,
-                      "description": { "content": "", "type": "text/plain" },
-                      "key": "program_label",
-                      "value": "<string>"
-                    }
-                  ],
-                  "variable": []
-                },
-                "header": [
-                  { "key": "Accept", "value": "<string>" },
-                  {
-                    "description": {
-                      "content": "Added as a part of security scheme: apikey",
-                      "type": "text/plain"
-                    },
-                    "key": "Authorization",
-                    "value": "<API Key>"
-                  }
-                ],
-                "method": "GET",
-                "body": {}
-              },
-              "status": "Bad Request",
-              "code": 400,
-              "header": [{ "key": "Content-Type", "value": "<string>" }],
-              "cookie": [],
-              "_postman_previewlanguage": "json"
-            },
-            {
-              "id": "04b92a43-9abe-4f30-9db4-fc0c9eaa4a85",
-              "name": "expression_invalid_syntax",
               "originalRequest": {
                 "url": {
                   "path": ["v2", "campaigns", "built"],
@@ -65819,55 +65378,6 @@
             {
               "id": "db3494bd-9521-4664-9188-592d9b7fded4",
               "name": "missing_request_body",
-              "originalRequest": {
-                "url": {
-                  "path": ["v2", "campaigns", "built"],
-                  "host": ["{{baseUrl}}"],
-                  "query": [
-                    {
-                      "disabled": false,
-                      "description": { "content": "", "type": "text/plain" },
-                      "key": "version",
-                      "value": "<string>"
-                    },
-                    {
-                      "disabled": false,
-                      "description": { "content": "", "type": "text/plain" },
-                      "key": "reward_supplier_id",
-                      "value": "<string>"
-                    },
-                    {
-                      "disabled": false,
-                      "description": { "content": "", "type": "text/plain" },
-                      "key": "program_label",
-                      "value": "<string>"
-                    }
-                  ],
-                  "variable": []
-                },
-                "header": [
-                  { "key": "Accept", "value": "<string>" },
-                  {
-                    "description": {
-                      "content": "Added as a part of security scheme: apikey",
-                      "type": "text/plain"
-                    },
-                    "key": "Authorization",
-                    "value": "<API Key>"
-                  }
-                ],
-                "method": "GET",
-                "body": {}
-              },
-              "status": "Bad Request",
-              "code": 400,
-              "header": [{ "key": "Content-Type", "value": "<string>" }],
-              "cookie": [],
-              "_postman_previewlanguage": "json"
-            },
-            {
-              "id": "e24d13e4-7c6a-4faf-b981-3d4e1654e7ac",
-              "name": "rebuild_campaigns_build_failed",
               "originalRequest": {
                 "url": {
                   "path": ["v2", "campaigns", "built"],
@@ -70384,36 +69894,6 @@
               "_postman_previewlanguage": "json"
             },
             {
-              "id": "2b602c76-ef06-49ab-928f-0ca84e86fc71",
-              "name": "campaign_build_failed",
-              "originalRequest": {
-                "url": {
-                  "path": ["v2", "campaigns", ":campaignId", "built"],
-                  "host": ["{{baseUrl}}"],
-                  "query": [],
-                  "variable": []
-                },
-                "header": [
-                  { "key": "Accept", "value": "<string>" },
-                  {
-                    "description": {
-                      "content": "Added as a part of security scheme: apikey",
-                      "type": "text/plain"
-                    },
-                    "key": "Authorization",
-                    "value": "<API Key>"
-                  }
-                ],
-                "method": "GET",
-                "body": {}
-              },
-              "status": "Bad Request",
-              "code": 400,
-              "header": [{ "key": "Content-Type", "value": "<string>" }],
-              "cookie": [],
-              "_postman_previewlanguage": "json"
-            },
-            {
               "id": "7180f2ce-483b-4112-910c-ab2f73e573a2",
               "name": "campaign_concurrent_update",
               "originalRequest": {
@@ -70564,248 +70044,8 @@
               "_postman_previewlanguage": "json"
             },
             {
-              "id": "2f46dd20-ab0e-4c90-a68d-e402f76fa1b7",
-              "name": "component_operation_code_sample_invalid",
-              "originalRequest": {
-                "url": {
-                  "path": ["v2", "campaigns", ":campaignId", "built"],
-                  "host": ["{{baseUrl}}"],
-                  "query": [],
-                  "variable": []
-                },
-                "header": [
-                  { "key": "Accept", "value": "<string>" },
-                  {
-                    "description": {
-                      "content": "Added as a part of security scheme: apikey",
-                      "type": "text/plain"
-                    },
-                    "key": "Authorization",
-                    "value": "<API Key>"
-                  }
-                ],
-                "method": "GET",
-                "body": {}
-              },
-              "status": "Bad Request",
-              "code": 400,
-              "header": [{ "key": "Content-Type", "value": "<string>" }],
-              "cookie": [],
-              "_postman_previewlanguage": "json"
-            },
-            {
-              "id": "a270ab4d-8a72-43dc-8a77-ef52aa6aa4d6",
-              "name": "component_operation_parameter_invalid",
-              "originalRequest": {
-                "url": {
-                  "path": ["v2", "campaigns", ":campaignId", "built"],
-                  "host": ["{{baseUrl}}"],
-                  "query": [],
-                  "variable": []
-                },
-                "header": [
-                  { "key": "Accept", "value": "<string>" },
-                  {
-                    "description": {
-                      "content": "Added as a part of security scheme: apikey",
-                      "type": "text/plain"
-                    },
-                    "key": "Authorization",
-                    "value": "<API Key>"
-                  }
-                ],
-                "method": "GET",
-                "body": {}
-              },
-              "status": "Bad Request",
-              "code": 400,
-              "header": [{ "key": "Content-Type", "value": "<string>" }],
-              "cookie": [],
-              "_postman_previewlanguage": "json"
-            },
-            {
-              "id": "652612bf-8f9e-45ca-aff1-22fa8ae3fb00",
-              "name": "component_operation_path_malformed",
-              "originalRequest": {
-                "url": {
-                  "path": ["v2", "campaigns", ":campaignId", "built"],
-                  "host": ["{{baseUrl}}"],
-                  "query": [],
-                  "variable": []
-                },
-                "header": [
-                  { "key": "Accept", "value": "<string>" },
-                  {
-                    "description": {
-                      "content": "Added as a part of security scheme: apikey",
-                      "type": "text/plain"
-                    },
-                    "key": "Authorization",
-                    "value": "<API Key>"
-                  }
-                ],
-                "method": "GET",
-                "body": {}
-              },
-              "status": "Bad Request",
-              "code": 400,
-              "header": [{ "key": "Content-Type", "value": "<string>" }],
-              "cookie": [],
-              "_postman_previewlanguage": "json"
-            },
-            {
-              "id": "2600d5e1-27f2-4caf-a61f-6eef81326a70",
-              "name": "component_operation_path_missing",
-              "originalRequest": {
-                "url": {
-                  "path": ["v2", "campaigns", ":campaignId", "built"],
-                  "host": ["{{baseUrl}}"],
-                  "query": [],
-                  "variable": []
-                },
-                "header": [
-                  { "key": "Accept", "value": "<string>" },
-                  {
-                    "description": {
-                      "content": "Added as a part of security scheme: apikey",
-                      "type": "text/plain"
-                    },
-                    "key": "Authorization",
-                    "value": "<API Key>"
-                  }
-                ],
-                "method": "GET",
-                "body": {}
-              },
-              "status": "Bad Request",
-              "code": 400,
-              "header": [{ "key": "Content-Type", "value": "<string>" }],
-              "cookie": [],
-              "_postman_previewlanguage": "json"
-            },
-            {
-              "id": "8e3e7f82-3310-4669-bf65-0d5312a87251",
-              "name": "component_operation_schema_invalid",
-              "originalRequest": {
-                "url": {
-                  "path": ["v2", "campaigns", ":campaignId", "built"],
-                  "host": ["{{baseUrl}}"],
-                  "query": [],
-                  "variable": []
-                },
-                "header": [
-                  { "key": "Accept", "value": "<string>" },
-                  {
-                    "description": {
-                      "content": "Added as a part of security scheme: apikey",
-                      "type": "text/plain"
-                    },
-                    "key": "Authorization",
-                    "value": "<API Key>"
-                  }
-                ],
-                "method": "GET",
-                "body": {}
-              },
-              "status": "Bad Request",
-              "code": 400,
-              "header": [{ "key": "Content-Type", "value": "<string>" }],
-              "cookie": [],
-              "_postman_previewlanguage": "json"
-            },
-            {
-              "id": "3255a239-3c80-4059-9c9f-71d2fc79f677",
-              "name": "component_operation_schema_too_large",
-              "originalRequest": {
-                "url": {
-                  "path": ["v2", "campaigns", ":campaignId", "built"],
-                  "host": ["{{baseUrl}}"],
-                  "query": [],
-                  "variable": []
-                },
-                "header": [
-                  { "key": "Accept", "value": "<string>" },
-                  {
-                    "description": {
-                      "content": "Added as a part of security scheme: apikey",
-                      "type": "text/plain"
-                    },
-                    "key": "Authorization",
-                    "value": "<API Key>"
-                  }
-                ],
-                "method": "GET",
-                "body": {}
-              },
-              "status": "Bad Request",
-              "code": 400,
-              "header": [{ "key": "Content-Type", "value": "<string>" }],
-              "cookie": [],
-              "_postman_previewlanguage": "json"
-            },
-            {
-              "id": "5c2bfe71-3a43-4160-8643-dbf33c554d44",
-              "name": "controller_state_misconfiguration",
-              "originalRequest": {
-                "url": {
-                  "path": ["v2", "campaigns", ":campaignId", "built"],
-                  "host": ["{{baseUrl}}"],
-                  "query": [],
-                  "variable": []
-                },
-                "header": [
-                  { "key": "Accept", "value": "<string>" },
-                  {
-                    "description": {
-                      "content": "Added as a part of security scheme: apikey",
-                      "type": "text/plain"
-                    },
-                    "key": "Authorization",
-                    "value": "<API Key>"
-                  }
-                ],
-                "method": "GET",
-                "body": {}
-              },
-              "status": "Bad Request",
-              "code": 400,
-              "header": [{ "key": "Content-Type", "value": "<string>" }],
-              "cookie": [],
-              "_postman_previewlanguage": "json"
-            },
-            {
               "id": "111c8be5-6eca-450e-832b-d8d018d2f106",
               "name": "date_invalid",
-              "originalRequest": {
-                "url": {
-                  "path": ["v2", "campaigns", ":campaignId", "built"],
-                  "host": ["{{baseUrl}}"],
-                  "query": [],
-                  "variable": []
-                },
-                "header": [
-                  { "key": "Accept", "value": "<string>" },
-                  {
-                    "description": {
-                      "content": "Added as a part of security scheme: apikey",
-                      "type": "text/plain"
-                    },
-                    "key": "Authorization",
-                    "value": "<API Key>"
-                  }
-                ],
-                "method": "GET",
-                "body": {}
-              },
-              "status": "Bad Request",
-              "code": 400,
-              "header": [{ "key": "Content-Type", "value": "<string>" }],
-              "cookie": [],
-              "_postman_previewlanguage": "json"
-            },
-            {
-              "id": "ed8d0a1a-8dbc-4a07-9a05-1bfb27494540",
-              "name": "expression_invalid_syntax",
               "originalRequest": {
                 "url": {
                   "path": ["v2", "campaigns", ":campaignId", "built"],
@@ -71106,36 +70346,6 @@
             {
               "id": "0b4421ee-dfa0-4869-a381-20899bdc706e",
               "name": "missing_request_body",
-              "originalRequest": {
-                "url": {
-                  "path": ["v2", "campaigns", ":campaignId", "built"],
-                  "host": ["{{baseUrl}}"],
-                  "query": [],
-                  "variable": []
-                },
-                "header": [
-                  { "key": "Accept", "value": "<string>" },
-                  {
-                    "description": {
-                      "content": "Added as a part of security scheme: apikey",
-                      "type": "text/plain"
-                    },
-                    "key": "Authorization",
-                    "value": "<API Key>"
-                  }
-                ],
-                "method": "GET",
-                "body": {}
-              },
-              "status": "Bad Request",
-              "code": 400,
-              "header": [{ "key": "Content-Type", "value": "<string>" }],
-              "cookie": [],
-              "_postman_previewlanguage": "json"
-            },
-            {
-              "id": "6163bd1d-1240-424b-8dac-cbdee4dd0e90",
-              "name": "rebuild_campaigns_build_failed",
               "originalRequest": {
                 "url": {
                   "path": ["v2", "campaigns", ":campaignId", "built"],
@@ -74830,43 +74040,6 @@
               "_postman_previewlanguage": "json"
             },
             {
-              "id": "2d827eb5-2b55-4d19-a5c2-d98d7600335d",
-              "name": "campaign_build_failed",
-              "originalRequest": {
-                "url": {
-                  "path": [
-                    "v2",
-                    "campaigns",
-                    ":campaignId",
-                    "version",
-                    ":version",
-                    "built"
-                  ],
-                  "host": ["{{baseUrl}}"],
-                  "query": [],
-                  "variable": []
-                },
-                "header": [
-                  { "key": "Accept", "value": "<string>" },
-                  {
-                    "description": {
-                      "content": "Added as a part of security scheme: apikey",
-                      "type": "text/plain"
-                    },
-                    "key": "Authorization",
-                    "value": "<API Key>"
-                  }
-                ],
-                "method": "GET",
-                "body": {}
-              },
-              "status": "Bad Request",
-              "code": 400,
-              "header": [{ "key": "Content-Type", "value": "<string>" }],
-              "cookie": [],
-              "_postman_previewlanguage": "json"
-            },
-            {
               "id": "14a90f04-afe5-4104-871b-f4dfb8ede8e2",
               "name": "campaign_concurrent_update",
               "originalRequest": {
@@ -75052,304 +74225,8 @@
               "_postman_previewlanguage": "json"
             },
             {
-              "id": "7350d808-969b-4bff-9475-525abd044a96",
-              "name": "component_operation_code_sample_invalid",
-              "originalRequest": {
-                "url": {
-                  "path": [
-                    "v2",
-                    "campaigns",
-                    ":campaignId",
-                    "version",
-                    ":version",
-                    "built"
-                  ],
-                  "host": ["{{baseUrl}}"],
-                  "query": [],
-                  "variable": []
-                },
-                "header": [
-                  { "key": "Accept", "value": "<string>" },
-                  {
-                    "description": {
-                      "content": "Added as a part of security scheme: apikey",
-                      "type": "text/plain"
-                    },
-                    "key": "Authorization",
-                    "value": "<API Key>"
-                  }
-                ],
-                "method": "GET",
-                "body": {}
-              },
-              "status": "Bad Request",
-              "code": 400,
-              "header": [{ "key": "Content-Type", "value": "<string>" }],
-              "cookie": [],
-              "_postman_previewlanguage": "json"
-            },
-            {
-              "id": "86b1c8ad-5847-481a-b87a-a4c91d56c762",
-              "name": "component_operation_parameter_invalid",
-              "originalRequest": {
-                "url": {
-                  "path": [
-                    "v2",
-                    "campaigns",
-                    ":campaignId",
-                    "version",
-                    ":version",
-                    "built"
-                  ],
-                  "host": ["{{baseUrl}}"],
-                  "query": [],
-                  "variable": []
-                },
-                "header": [
-                  { "key": "Accept", "value": "<string>" },
-                  {
-                    "description": {
-                      "content": "Added as a part of security scheme: apikey",
-                      "type": "text/plain"
-                    },
-                    "key": "Authorization",
-                    "value": "<API Key>"
-                  }
-                ],
-                "method": "GET",
-                "body": {}
-              },
-              "status": "Bad Request",
-              "code": 400,
-              "header": [{ "key": "Content-Type", "value": "<string>" }],
-              "cookie": [],
-              "_postman_previewlanguage": "json"
-            },
-            {
-              "id": "14ee85cd-935d-4222-8745-3261aa96b9fa",
-              "name": "component_operation_path_malformed",
-              "originalRequest": {
-                "url": {
-                  "path": [
-                    "v2",
-                    "campaigns",
-                    ":campaignId",
-                    "version",
-                    ":version",
-                    "built"
-                  ],
-                  "host": ["{{baseUrl}}"],
-                  "query": [],
-                  "variable": []
-                },
-                "header": [
-                  { "key": "Accept", "value": "<string>" },
-                  {
-                    "description": {
-                      "content": "Added as a part of security scheme: apikey",
-                      "type": "text/plain"
-                    },
-                    "key": "Authorization",
-                    "value": "<API Key>"
-                  }
-                ],
-                "method": "GET",
-                "body": {}
-              },
-              "status": "Bad Request",
-              "code": 400,
-              "header": [{ "key": "Content-Type", "value": "<string>" }],
-              "cookie": [],
-              "_postman_previewlanguage": "json"
-            },
-            {
-              "id": "6d31a6b1-4c01-4e90-8fc8-c17ddcd647ca",
-              "name": "component_operation_path_missing",
-              "originalRequest": {
-                "url": {
-                  "path": [
-                    "v2",
-                    "campaigns",
-                    ":campaignId",
-                    "version",
-                    ":version",
-                    "built"
-                  ],
-                  "host": ["{{baseUrl}}"],
-                  "query": [],
-                  "variable": []
-                },
-                "header": [
-                  { "key": "Accept", "value": "<string>" },
-                  {
-                    "description": {
-                      "content": "Added as a part of security scheme: apikey",
-                      "type": "text/plain"
-                    },
-                    "key": "Authorization",
-                    "value": "<API Key>"
-                  }
-                ],
-                "method": "GET",
-                "body": {}
-              },
-              "status": "Bad Request",
-              "code": 400,
-              "header": [{ "key": "Content-Type", "value": "<string>" }],
-              "cookie": [],
-              "_postman_previewlanguage": "json"
-            },
-            {
-              "id": "8ae76671-40f6-4217-b98f-6af899e9f23b",
-              "name": "component_operation_schema_invalid",
-              "originalRequest": {
-                "url": {
-                  "path": [
-                    "v2",
-                    "campaigns",
-                    ":campaignId",
-                    "version",
-                    ":version",
-                    "built"
-                  ],
-                  "host": ["{{baseUrl}}"],
-                  "query": [],
-                  "variable": []
-                },
-                "header": [
-                  { "key": "Accept", "value": "<string>" },
-                  {
-                    "description": {
-                      "content": "Added as a part of security scheme: apikey",
-                      "type": "text/plain"
-                    },
-                    "key": "Authorization",
-                    "value": "<API Key>"
-                  }
-                ],
-                "method": "GET",
-                "body": {}
-              },
-              "status": "Bad Request",
-              "code": 400,
-              "header": [{ "key": "Content-Type", "value": "<string>" }],
-              "cookie": [],
-              "_postman_previewlanguage": "json"
-            },
-            {
-              "id": "c32e0f87-4900-4e29-ba72-2bfa708e7c1b",
-              "name": "component_operation_schema_too_large",
-              "originalRequest": {
-                "url": {
-                  "path": [
-                    "v2",
-                    "campaigns",
-                    ":campaignId",
-                    "version",
-                    ":version",
-                    "built"
-                  ],
-                  "host": ["{{baseUrl}}"],
-                  "query": [],
-                  "variable": []
-                },
-                "header": [
-                  { "key": "Accept", "value": "<string>" },
-                  {
-                    "description": {
-                      "content": "Added as a part of security scheme: apikey",
-                      "type": "text/plain"
-                    },
-                    "key": "Authorization",
-                    "value": "<API Key>"
-                  }
-                ],
-                "method": "GET",
-                "body": {}
-              },
-              "status": "Bad Request",
-              "code": 400,
-              "header": [{ "key": "Content-Type", "value": "<string>" }],
-              "cookie": [],
-              "_postman_previewlanguage": "json"
-            },
-            {
-              "id": "af9cb208-c7f9-45ec-ba85-a01ad7356b43",
-              "name": "controller_state_misconfiguration",
-              "originalRequest": {
-                "url": {
-                  "path": [
-                    "v2",
-                    "campaigns",
-                    ":campaignId",
-                    "version",
-                    ":version",
-                    "built"
-                  ],
-                  "host": ["{{baseUrl}}"],
-                  "query": [],
-                  "variable": []
-                },
-                "header": [
-                  { "key": "Accept", "value": "<string>" },
-                  {
-                    "description": {
-                      "content": "Added as a part of security scheme: apikey",
-                      "type": "text/plain"
-                    },
-                    "key": "Authorization",
-                    "value": "<API Key>"
-                  }
-                ],
-                "method": "GET",
-                "body": {}
-              },
-              "status": "Bad Request",
-              "code": 400,
-              "header": [{ "key": "Content-Type", "value": "<string>" }],
-              "cookie": [],
-              "_postman_previewlanguage": "json"
-            },
-            {
               "id": "eb35c842-48e4-4d85-bd0b-4a15b778b7b7",
               "name": "date_invalid",
-              "originalRequest": {
-                "url": {
-                  "path": [
-                    "v2",
-                    "campaigns",
-                    ":campaignId",
-                    "version",
-                    ":version",
-                    "built"
-                  ],
-                  "host": ["{{baseUrl}}"],
-                  "query": [],
-                  "variable": []
-                },
-                "header": [
-                  { "key": "Accept", "value": "<string>" },
-                  {
-                    "description": {
-                      "content": "Added as a part of security scheme: apikey",
-                      "type": "text/plain"
-                    },
-                    "key": "Authorization",
-                    "value": "<API Key>"
-                  }
-                ],
-                "method": "GET",
-                "body": {}
-              },
-              "status": "Bad Request",
-              "code": 400,
-              "header": [{ "key": "Content-Type", "value": "<string>" }],
-              "cookie": [],
-              "_postman_previewlanguage": "json"
-            },
-            {
-              "id": "cd1bdc10-1253-45dd-9a6d-b3a4c3ede75b",
-              "name": "expression_invalid_syntax",
               "originalRequest": {
                 "url": {
                   "path": [
@@ -75720,43 +74597,6 @@
             {
               "id": "bda908c8-b1c3-49c3-9d6c-852baa01b8ae",
               "name": "missing_request_body",
-              "originalRequest": {
-                "url": {
-                  "path": [
-                    "v2",
-                    "campaigns",
-                    ":campaignId",
-                    "version",
-                    ":version",
-                    "built"
-                  ],
-                  "host": ["{{baseUrl}}"],
-                  "query": [],
-                  "variable": []
-                },
-                "header": [
-                  { "key": "Accept", "value": "<string>" },
-                  {
-                    "description": {
-                      "content": "Added as a part of security scheme: apikey",
-                      "type": "text/plain"
-                    },
-                    "key": "Authorization",
-                    "value": "<API Key>"
-                  }
-                ],
-                "method": "GET",
-                "body": {}
-              },
-              "status": "Bad Request",
-              "code": 400,
-              "header": [{ "key": "Content-Type", "value": "<string>" }],
-              "cookie": [],
-              "_postman_previewlanguage": "json"
-            },
-            {
-              "id": "717d46f2-039b-4d7f-9660-dbd85cfbeed0",
-              "name": "rebuild_campaigns_build_failed",
               "originalRequest": {
                 "url": {
                   "path": [
@@ -508486,7 +507326,7 @@
               { "key": "Accept", "value": "<string>" }
             ],
             "method": "PATCH",
-            "body": { "mode": "raw", "raw": "sunt consequat laboris fugiat" },
+            "body": { "mode": "raw", "raw": "proident Lorem aliqua" },
             "auth": null
           },
           "response": [
@@ -508521,10 +507361,7 @@
                   }
                 ],
                 "method": "PATCH",
-                "body": {
-                  "mode": "raw",
-                  "raw": "sunt consequat laboris fugiat"
-                }
+                "body": { "mode": "raw", "raw": "proident Lorem aliqua" }
               },
               "status": "Bad Request",
               "code": 400,
@@ -508563,10 +507400,7 @@
                   }
                 ],
                 "method": "PATCH",
-                "body": {
-                  "mode": "raw",
-                  "raw": "sunt consequat laboris fugiat"
-                }
+                "body": { "mode": "raw", "raw": "proident Lorem aliqua" }
               },
               "status": "Bad Request",
               "code": 400,
@@ -508605,10 +507439,7 @@
                   }
                 ],
                 "method": "PATCH",
-                "body": {
-                  "mode": "raw",
-                  "raw": "sunt consequat laboris fugiat"
-                }
+                "body": { "mode": "raw", "raw": "proident Lorem aliqua" }
               },
               "status": "Bad Request",
               "code": 400,
@@ -508647,10 +507478,7 @@
                   }
                 ],
                 "method": "PATCH",
-                "body": {
-                  "mode": "raw",
-                  "raw": "sunt consequat laboris fugiat"
-                }
+                "body": { "mode": "raw", "raw": "proident Lorem aliqua" }
               },
               "status": "Bad Request",
               "code": 400,
@@ -508689,10 +507517,7 @@
                   }
                 ],
                 "method": "PATCH",
-                "body": {
-                  "mode": "raw",
-                  "raw": "sunt consequat laboris fugiat"
-                }
+                "body": { "mode": "raw", "raw": "proident Lorem aliqua" }
               },
               "status": "Bad Request",
               "code": 400,
@@ -508731,10 +507556,7 @@
                   }
                 ],
                 "method": "PATCH",
-                "body": {
-                  "mode": "raw",
-                  "raw": "sunt consequat laboris fugiat"
-                }
+                "body": { "mode": "raw", "raw": "proident Lorem aliqua" }
               },
               "status": "Bad Request",
               "code": 400,
@@ -508773,10 +507595,7 @@
                   }
                 ],
                 "method": "PATCH",
-                "body": {
-                  "mode": "raw",
-                  "raw": "sunt consequat laboris fugiat"
-                }
+                "body": { "mode": "raw", "raw": "proident Lorem aliqua" }
               },
               "status": "Bad Request",
               "code": 400,
@@ -508815,10 +507634,7 @@
                   }
                 ],
                 "method": "PATCH",
-                "body": {
-                  "mode": "raw",
-                  "raw": "sunt consequat laboris fugiat"
-                }
+                "body": { "mode": "raw", "raw": "proident Lorem aliqua" }
               },
               "status": "Bad Request",
               "code": 400,
@@ -508857,10 +507673,7 @@
                   }
                 ],
                 "method": "PATCH",
-                "body": {
-                  "mode": "raw",
-                  "raw": "sunt consequat laboris fugiat"
-                }
+                "body": { "mode": "raw", "raw": "proident Lorem aliqua" }
               },
               "status": "Bad Request",
               "code": 400,
@@ -508899,10 +507712,7 @@
                   }
                 ],
                 "method": "PATCH",
-                "body": {
-                  "mode": "raw",
-                  "raw": "sunt consequat laboris fugiat"
-                }
+                "body": { "mode": "raw", "raw": "proident Lorem aliqua" }
               },
               "status": "Bad Request",
               "code": 400,
@@ -508941,10 +507751,7 @@
                   }
                 ],
                 "method": "PATCH",
-                "body": {
-                  "mode": "raw",
-                  "raw": "sunt consequat laboris fugiat"
-                }
+                "body": { "mode": "raw", "raw": "proident Lorem aliqua" }
               },
               "status": "Bad Request",
               "code": 400,
@@ -508983,10 +507790,7 @@
                   }
                 ],
                 "method": "PATCH",
-                "body": {
-                  "mode": "raw",
-                  "raw": "sunt consequat laboris fugiat"
-                }
+                "body": { "mode": "raw", "raw": "proident Lorem aliqua" }
               },
               "status": "Unauthorized",
               "code": 401,
@@ -509025,10 +507829,7 @@
                   }
                 ],
                 "method": "PATCH",
-                "body": {
-                  "mode": "raw",
-                  "raw": "sunt consequat laboris fugiat"
-                }
+                "body": { "mode": "raw", "raw": "proident Lorem aliqua" }
               },
               "status": "Payment Required",
               "code": 402,
@@ -509067,10 +507868,7 @@
                   }
                 ],
                 "method": "PATCH",
-                "body": {
-                  "mode": "raw",
-                  "raw": "sunt consequat laboris fugiat"
-                }
+                "body": { "mode": "raw", "raw": "proident Lorem aliqua" }
               },
               "status": "Forbidden",
               "code": 403,
@@ -509109,10 +507907,7 @@
                   }
                 ],
                 "method": "PATCH",
-                "body": {
-                  "mode": "raw",
-                  "raw": "sunt consequat laboris fugiat"
-                }
+                "body": { "mode": "raw", "raw": "proident Lorem aliqua" }
               },
               "status": "Forbidden",
               "code": 403,
@@ -509151,10 +507946,7 @@
                   }
                 ],
                 "method": "PATCH",
-                "body": {
-                  "mode": "raw",
-                  "raw": "sunt consequat laboris fugiat"
-                }
+                "body": { "mode": "raw", "raw": "proident Lorem aliqua" }
               },
               "status": "Forbidden",
               "code": 403,
@@ -509193,10 +507985,7 @@
                   }
                 ],
                 "method": "PATCH",
-                "body": {
-                  "mode": "raw",
-                  "raw": "sunt consequat laboris fugiat"
-                }
+                "body": { "mode": "raw", "raw": "proident Lorem aliqua" }
               },
               "status": "Forbidden",
               "code": 403,
@@ -509235,10 +508024,7 @@
                   }
                 ],
                 "method": "PATCH",
-                "body": {
-                  "mode": "raw",
-                  "raw": "sunt consequat laboris fugiat"
-                }
+                "body": { "mode": "raw", "raw": "proident Lorem aliqua" }
               },
               "status": "Unsupported Media Type",
               "code": 415,
@@ -509277,10 +508063,7 @@
                   }
                 ],
                 "method": "PATCH",
-                "body": {
-                  "mode": "raw",
-                  "raw": "sunt consequat laboris fugiat"
-                }
+                "body": { "mode": "raw", "raw": "proident Lorem aliqua" }
               },
               "status": "Too Many Requests",
               "code": 429,
@@ -509319,10 +508102,7 @@
                   }
                 ],
                 "method": "PATCH",
-                "body": {
-                  "mode": "raw",
-                  "raw": "sunt consequat laboris fugiat"
-                }
+                "body": { "mode": "raw", "raw": "proident Lorem aliqua" }
               },
               "status": "Bad Gateway",
               "code": 502,
@@ -509361,10 +508141,7 @@
                   }
                 ],
                 "method": "PATCH",
-                "body": {
-                  "mode": "raw",
-                  "raw": "sunt consequat laboris fugiat"
-                }
+                "body": { "mode": "raw", "raw": "proident Lorem aliqua" }
               },
               "status": "Bad Gateway",
               "code": 502,
