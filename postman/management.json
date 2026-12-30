@@ -350541,6 +350541,43 @@
               "_postman_previewlanguage": "json"
             },
             {
+              "id": "af44ad35-043f-4a30-8731-eac95aac41b4",
+              "name": "component_id_not_accessible",
+              "originalRequest": {
+                "url": {
+                  "path": ["v2", "components", ":component_id", "duplicate"],
+                  "host": ["{{baseUrl}}"],
+                  "query": [],
+                  "variable": []
+                },
+                "header": [
+                  { "key": "Content-Type", "value": "<string>" },
+                  { "key": "Accept", "value": "<string>" },
+                  {
+                    "description": {
+                      "content": "Added as a part of security scheme: apikey",
+                      "type": "text/plain"
+                    },
+                    "key": "Authorization",
+                    "value": "<API Key>"
+                  }
+                ],
+                "method": "POST",
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n  \"overrides\": {\n    \"components\": {\n      \".roles/advocate.flows/share\": {\n        \"settings\": [\n          {\n            \"name\": \"cta\",\n            \"values\": {\n              \"default\": \"Share now\"\n            }\n          }\n        ]\n      }\n    },\n    \"display_name\": \"Referral Program\",\n    \"name\": \"referral\",\n    \"settings\": [\n      {\n        \"name\": \"headline\",\n        \"remove_values\": [\n          \"fr\"\n        ],\n        \"values\": {\n          \"default\": \"Invite a friend\",\n          \"es\": \"Invita a un amigo\"\n        }\n      }\n    ]\n  },\n  \"target_component_path\": \"7276515999902863419\",\n  \"target_socket_name\": \"placements\"\n}",
+                  "options": {
+                    "raw": { "headerFamily": "json", "language": "json" }
+                  }
+                }
+              },
+              "status": "Bad Request",
+              "code": 400,
+              "header": [{ "key": "Content-Type", "value": "<string>" }],
+              "cookie": [],
+              "_postman_previewlanguage": "json"
+            },
+            {
               "id": "79acf120-783a-4346-8c3d-091efea6f1a1",
               "name": "component_install_failed",
               "originalRequest": {
@@ -350800,6 +350837,43 @@
               "_postman_previewlanguage": "json"
             },
             {
+              "id": "f4ad8a1d-c7fe-4ec0-9d49-dbf16e75a209",
+              "name": "default_key_not_allowed",
+              "originalRequest": {
+                "url": {
+                  "path": ["v2", "components", ":component_id", "duplicate"],
+                  "host": ["{{baseUrl}}"],
+                  "query": [],
+                  "variable": []
+                },
+                "header": [
+                  { "key": "Content-Type", "value": "<string>" },
+                  { "key": "Accept", "value": "<string>" },
+                  {
+                    "description": {
+                      "content": "Added as a part of security scheme: apikey",
+                      "type": "text/plain"
+                    },
+                    "key": "Authorization",
+                    "value": "<API Key>"
+                  }
+                ],
+                "method": "POST",
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n  \"overrides\": {\n    \"components\": {\n      \".roles/advocate.flows/share\": {\n        \"settings\": [\n          {\n            \"name\": \"cta\",\n            \"values\": {\n              \"default\": \"Share now\"\n            }\n          }\n        ]\n      }\n    },\n    \"display_name\": \"Referral Program\",\n    \"name\": \"referral\",\n    \"settings\": [\n      {\n        \"name\": \"headline\",\n        \"remove_values\": [\n          \"fr\"\n        ],\n        \"values\": {\n          \"default\": \"Invite a friend\",\n          \"es\": \"Invita a un amigo\"\n        }\n      }\n    ]\n  },\n  \"target_component_path\": \"7276515999902863419\",\n  \"target_socket_name\": \"placements\"\n}",
+                  "options": {
+                    "raw": { "headerFamily": "json", "language": "json" }
+                  }
+                }
+              },
+              "status": "Bad Request",
+              "code": 400,
+              "header": [{ "key": "Content-Type", "value": "<string>" }],
+              "cookie": [],
+              "_postman_previewlanguage": "json"
+            },
+            {
               "id": "d3ccf00e-3220-47a1-bd44-995f9fa2abf9",
               "name": "description_length_out_of_range",
               "originalRequest": {
@@ -350987,6 +351061,43 @@
             {
               "id": "83579836-c1f4-4b37-8a38-283180ab616b",
               "name": "invalid_parameter",
+              "originalRequest": {
+                "url": {
+                  "path": ["v2", "components", ":component_id", "duplicate"],
+                  "host": ["{{baseUrl}}"],
+                  "query": [],
+                  "variable": []
+                },
+                "header": [
+                  { "key": "Content-Type", "value": "<string>" },
+                  { "key": "Accept", "value": "<string>" },
+                  {
+                    "description": {
+                      "content": "Added as a part of security scheme: apikey",
+                      "type": "text/plain"
+                    },
+                    "key": "Authorization",
+                    "value": "<API Key>"
+                  }
+                ],
+                "method": "POST",
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n  \"overrides\": {\n    \"components\": {\n      \".roles/advocate.flows/share\": {\n        \"settings\": [\n          {\n            \"name\": \"cta\",\n            \"values\": {\n              \"default\": \"Share now\"\n            }\n          }\n        ]\n      }\n    },\n    \"display_name\": \"Referral Program\",\n    \"name\": \"referral\",\n    \"settings\": [\n      {\n        \"name\": \"headline\",\n        \"remove_values\": [\n          \"fr\"\n        ],\n        \"values\": {\n          \"default\": \"Invite a friend\",\n          \"es\": \"Invita a un amigo\"\n        }\n      }\n    ]\n  },\n  \"target_component_path\": \"7276515999902863419\",\n  \"target_socket_name\": \"placements\"\n}",
+                  "options": {
+                    "raw": { "headerFamily": "json", "language": "json" }
+                  }
+                }
+              },
+              "status": "Bad Request",
+              "code": 400,
+              "header": [{ "key": "Content-Type", "value": "<string>" }],
+              "cookie": [],
+              "_postman_previewlanguage": "json"
+            },
+            {
+              "id": "2b84b8d9-55af-4e4e-997e-91688794606f",
+              "name": "invalid_translatable_value",
               "originalRequest": {
                 "url": {
                   "path": ["v2", "components", ":component_id", "duplicate"],
@@ -351246,6 +351357,43 @@
             {
               "id": "fa378442-4f23-4d4a-a081-19140fba2fdf",
               "name": "setting_name_missing",
+              "originalRequest": {
+                "url": {
+                  "path": ["v2", "components", ":component_id", "duplicate"],
+                  "host": ["{{baseUrl}}"],
+                  "query": [],
+                  "variable": []
+                },
+                "header": [
+                  { "key": "Content-Type", "value": "<string>" },
+                  { "key": "Accept", "value": "<string>" },
+                  {
+                    "description": {
+                      "content": "Added as a part of security scheme: apikey",
+                      "type": "text/plain"
+                    },
+                    "key": "Authorization",
+                    "value": "<API Key>"
+                  }
+                ],
+                "method": "POST",
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n  \"overrides\": {\n    \"components\": {\n      \".roles/advocate.flows/share\": {\n        \"settings\": [\n          {\n            \"name\": \"cta\",\n            \"values\": {\n              \"default\": \"Share now\"\n            }\n          }\n        ]\n      }\n    },\n    \"display_name\": \"Referral Program\",\n    \"name\": \"referral\",\n    \"settings\": [\n      {\n        \"name\": \"headline\",\n        \"remove_values\": [\n          \"fr\"\n        ],\n        \"values\": {\n          \"default\": \"Invite a friend\",\n          \"es\": \"Invita a un amigo\"\n        }\n      }\n    ]\n  },\n  \"target_component_path\": \"7276515999902863419\",\n  \"target_socket_name\": \"placements\"\n}",
+                  "options": {
+                    "raw": { "headerFamily": "json", "language": "json" }
+                  }
+                }
+              },
+              "status": "Bad Request",
+              "code": 400,
+              "header": [{ "key": "Content-Type", "value": "<string>" }],
+              "cookie": [],
+              "_postman_previewlanguage": "json"
+            },
+            {
+              "id": "6a384d99-6a6a-4068-9482-587171d04dfd",
+              "name": "setting_validation_exception",
               "originalRequest": {
                 "url": {
                   "path": ["v2", "components", ":component_id", "duplicate"],
@@ -352022,6 +352170,49 @@
               "_postman_previewlanguage": "json"
             },
             {
+              "id": "36e2ef7b-d03f-47d0-b2ad-a167eed0d4db",
+              "name": "component_id_not_accessible",
+              "originalRequest": {
+                "url": {
+                  "path": [
+                    "v2",
+                    "components",
+                    ":component_path",
+                    "-",
+                    "duplicate"
+                  ],
+                  "host": ["{{baseUrl}}"],
+                  "query": [],
+                  "variable": []
+                },
+                "header": [
+                  { "key": "Content-Type", "value": "<string>" },
+                  { "key": "Accept", "value": "<string>" },
+                  {
+                    "description": {
+                      "content": "Added as a part of security scheme: apikey",
+                      "type": "text/plain"
+                    },
+                    "key": "Authorization",
+                    "value": "<API Key>"
+                  }
+                ],
+                "method": "POST",
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n  \"overrides\": {\n    \"components\": {\n      \".roles/advocate.flows/share\": {\n        \"settings\": [\n          {\n            \"name\": \"cta\",\n            \"values\": {\n              \"default\": \"Share now\"\n            }\n          }\n        ]\n      }\n    },\n    \"display_name\": \"Referral Program\",\n    \"name\": \"referral\",\n    \"settings\": [\n      {\n        \"name\": \"headline\",\n        \"remove_values\": [\n          \"fr\"\n        ],\n        \"values\": {\n          \"default\": \"Invite a friend\",\n          \"es\": \"Invita a un amigo\"\n        }\n      }\n    ]\n  },\n  \"target_component_path\": \"7276515999902863419\",\n  \"target_socket_name\": \"placements\"\n}",
+                  "options": {
+                    "raw": { "headerFamily": "json", "language": "json" }
+                  }
+                }
+              },
+              "status": "Bad Request",
+              "code": 400,
+              "header": [{ "key": "Content-Type", "value": "<string>" }],
+              "cookie": [],
+              "_postman_previewlanguage": "json"
+            },
+            {
               "id": "0fdba902-aa1d-40ad-890a-b8744c3149f6",
               "name": "component_install_failed",
               "originalRequest": {
@@ -352323,6 +352514,49 @@
               "_postman_previewlanguage": "json"
             },
             {
+              "id": "2769835f-1cf5-4d98-afcd-e8c1a14cc758",
+              "name": "default_key_not_allowed",
+              "originalRequest": {
+                "url": {
+                  "path": [
+                    "v2",
+                    "components",
+                    ":component_path",
+                    "-",
+                    "duplicate"
+                  ],
+                  "host": ["{{baseUrl}}"],
+                  "query": [],
+                  "variable": []
+                },
+                "header": [
+                  { "key": "Content-Type", "value": "<string>" },
+                  { "key": "Accept", "value": "<string>" },
+                  {
+                    "description": {
+                      "content": "Added as a part of security scheme: apikey",
+                      "type": "text/plain"
+                    },
+                    "key": "Authorization",
+                    "value": "<API Key>"
+                  }
+                ],
+                "method": "POST",
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n  \"overrides\": {\n    \"components\": {\n      \".roles/advocate.flows/share\": {\n        \"settings\": [\n          {\n            \"name\": \"cta\",\n            \"values\": {\n              \"default\": \"Share now\"\n            }\n          }\n        ]\n      }\n    },\n    \"display_name\": \"Referral Program\",\n    \"name\": \"referral\",\n    \"settings\": [\n      {\n        \"name\": \"headline\",\n        \"remove_values\": [\n          \"fr\"\n        ],\n        \"values\": {\n          \"default\": \"Invite a friend\",\n          \"es\": \"Invita a un amigo\"\n        }\n      }\n    ]\n  },\n  \"target_component_path\": \"7276515999902863419\",\n  \"target_socket_name\": \"placements\"\n}",
+                  "options": {
+                    "raw": { "headerFamily": "json", "language": "json" }
+                  }
+                }
+              },
+              "status": "Bad Request",
+              "code": 400,
+              "header": [{ "key": "Content-Type", "value": "<string>" }],
+              "cookie": [],
+              "_postman_previewlanguage": "json"
+            },
+            {
               "id": "3e5ad1af-4537-42fa-a6c1-efa5c25097ad",
               "name": "description_length_out_of_range",
               "originalRequest": {
@@ -352540,6 +352774,49 @@
             {
               "id": "fa9fcf00-29bb-4450-87fb-7d0cd6818769",
               "name": "invalid_parameter",
+              "originalRequest": {
+                "url": {
+                  "path": [
+                    "v2",
+                    "components",
+                    ":component_path",
+                    "-",
+                    "duplicate"
+                  ],
+                  "host": ["{{baseUrl}}"],
+                  "query": [],
+                  "variable": []
+                },
+                "header": [
+                  { "key": "Content-Type", "value": "<string>" },
+                  { "key": "Accept", "value": "<string>" },
+                  {
+                    "description": {
+                      "content": "Added as a part of security scheme: apikey",
+                      "type": "text/plain"
+                    },
+                    "key": "Authorization",
+                    "value": "<API Key>"
+                  }
+                ],
+                "method": "POST",
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n  \"overrides\": {\n    \"components\": {\n      \".roles/advocate.flows/share\": {\n        \"settings\": [\n          {\n            \"name\": \"cta\",\n            \"values\": {\n              \"default\": \"Share now\"\n            }\n          }\n        ]\n      }\n    },\n    \"display_name\": \"Referral Program\",\n    \"name\": \"referral\",\n    \"settings\": [\n      {\n        \"name\": \"headline\",\n        \"remove_values\": [\n          \"fr\"\n        ],\n        \"values\": {\n          \"default\": \"Invite a friend\",\n          \"es\": \"Invita a un amigo\"\n        }\n      }\n    ]\n  },\n  \"target_component_path\": \"7276515999902863419\",\n  \"target_socket_name\": \"placements\"\n}",
+                  "options": {
+                    "raw": { "headerFamily": "json", "language": "json" }
+                  }
+                }
+              },
+              "status": "Bad Request",
+              "code": 400,
+              "header": [{ "key": "Content-Type", "value": "<string>" }],
+              "cookie": [],
+              "_postman_previewlanguage": "json"
+            },
+            {
+              "id": "42159c15-56e7-40a5-b2e3-0331e5a43ee6",
+              "name": "invalid_translatable_value",
               "originalRequest": {
                 "url": {
                   "path": [
@@ -352841,6 +353118,49 @@
             {
               "id": "7eec2d8d-8651-4fa2-bfe9-2a61fae0354b",
               "name": "setting_name_missing",
+              "originalRequest": {
+                "url": {
+                  "path": [
+                    "v2",
+                    "components",
+                    ":component_path",
+                    "-",
+                    "duplicate"
+                  ],
+                  "host": ["{{baseUrl}}"],
+                  "query": [],
+                  "variable": []
+                },
+                "header": [
+                  { "key": "Content-Type", "value": "<string>" },
+                  { "key": "Accept", "value": "<string>" },
+                  {
+                    "description": {
+                      "content": "Added as a part of security scheme: apikey",
+                      "type": "text/plain"
+                    },
+                    "key": "Authorization",
+                    "value": "<API Key>"
+                  }
+                ],
+                "method": "POST",
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n  \"overrides\": {\n    \"components\": {\n      \".roles/advocate.flows/share\": {\n        \"settings\": [\n          {\n            \"name\": \"cta\",\n            \"values\": {\n              \"default\": \"Share now\"\n            }\n          }\n        ]\n      }\n    },\n    \"display_name\": \"Referral Program\",\n    \"name\": \"referral\",\n    \"settings\": [\n      {\n        \"name\": \"headline\",\n        \"remove_values\": [\n          \"fr\"\n        ],\n        \"values\": {\n          \"default\": \"Invite a friend\",\n          \"es\": \"Invita a un amigo\"\n        }\n      }\n    ]\n  },\n  \"target_component_path\": \"7276515999902863419\",\n  \"target_socket_name\": \"placements\"\n}",
+                  "options": {
+                    "raw": { "headerFamily": "json", "language": "json" }
+                  }
+                }
+              },
+              "status": "Bad Request",
+              "code": 400,
+              "header": [{ "key": "Content-Type", "value": "<string>" }],
+              "cookie": [],
+              "_postman_previewlanguage": "json"
+            },
+            {
+              "id": "84813019-5094-453e-a58c-069c4f5ba061",
+              "name": "setting_validation_exception",
               "originalRequest": {
                 "url": {
                   "path": [
@@ -507326,7 +507646,7 @@
               { "key": "Accept", "value": "<string>" }
             ],
             "method": "PATCH",
-            "body": { "mode": "raw", "raw": "anim aliqua" },
+            "body": { "mode": "raw", "raw": "eiusmod" },
             "auth": null
           },
           "response": [
@@ -507361,7 +507681,7 @@
                   }
                 ],
                 "method": "PATCH",
-                "body": { "mode": "raw", "raw": "anim aliqua" }
+                "body": { "mode": "raw", "raw": "eiusmod" }
               },
               "status": "Bad Request",
               "code": 400,
@@ -507400,7 +507720,7 @@
                   }
                 ],
                 "method": "PATCH",
-                "body": { "mode": "raw", "raw": "anim aliqua" }
+                "body": { "mode": "raw", "raw": "eiusmod" }
               },
               "status": "Bad Request",
               "code": 400,
@@ -507439,7 +507759,7 @@
                   }
                 ],
                 "method": "PATCH",
-                "body": { "mode": "raw", "raw": "anim aliqua" }
+                "body": { "mode": "raw", "raw": "eiusmod" }
               },
               "status": "Bad Request",
               "code": 400,
@@ -507478,7 +507798,7 @@
                   }
                 ],
                 "method": "PATCH",
-                "body": { "mode": "raw", "raw": "anim aliqua" }
+                "body": { "mode": "raw", "raw": "eiusmod" }
               },
               "status": "Bad Request",
               "code": 400,
@@ -507517,7 +507837,7 @@
                   }
                 ],
                 "method": "PATCH",
-                "body": { "mode": "raw", "raw": "anim aliqua" }
+                "body": { "mode": "raw", "raw": "eiusmod" }
               },
               "status": "Bad Request",
               "code": 400,
@@ -507556,7 +507876,7 @@
                   }
                 ],
                 "method": "PATCH",
-                "body": { "mode": "raw", "raw": "anim aliqua" }
+                "body": { "mode": "raw", "raw": "eiusmod" }
               },
               "status": "Bad Request",
               "code": 400,
@@ -507595,7 +507915,7 @@
                   }
                 ],
                 "method": "PATCH",
-                "body": { "mode": "raw", "raw": "anim aliqua" }
+                "body": { "mode": "raw", "raw": "eiusmod" }
               },
               "status": "Bad Request",
               "code": 400,
@@ -507634,7 +507954,7 @@
                   }
                 ],
                 "method": "PATCH",
-                "body": { "mode": "raw", "raw": "anim aliqua" }
+                "body": { "mode": "raw", "raw": "eiusmod" }
               },
               "status": "Bad Request",
               "code": 400,
@@ -507673,7 +507993,7 @@
                   }
                 ],
                 "method": "PATCH",
-                "body": { "mode": "raw", "raw": "anim aliqua" }
+                "body": { "mode": "raw", "raw": "eiusmod" }
               },
               "status": "Bad Request",
               "code": 400,
@@ -507712,7 +508032,7 @@
                   }
                 ],
                 "method": "PATCH",
-                "body": { "mode": "raw", "raw": "anim aliqua" }
+                "body": { "mode": "raw", "raw": "eiusmod" }
               },
               "status": "Bad Request",
               "code": 400,
@@ -507751,7 +508071,7 @@
                   }
                 ],
                 "method": "PATCH",
-                "body": { "mode": "raw", "raw": "anim aliqua" }
+                "body": { "mode": "raw", "raw": "eiusmod" }
               },
               "status": "Bad Request",
               "code": 400,
@@ -507790,7 +508110,7 @@
                   }
                 ],
                 "method": "PATCH",
-                "body": { "mode": "raw", "raw": "anim aliqua" }
+                "body": { "mode": "raw", "raw": "eiusmod" }
               },
               "status": "Unauthorized",
               "code": 401,
@@ -507829,7 +508149,7 @@
                   }
                 ],
                 "method": "PATCH",
-                "body": { "mode": "raw", "raw": "anim aliqua" }
+                "body": { "mode": "raw", "raw": "eiusmod" }
               },
               "status": "Payment Required",
               "code": 402,
@@ -507868,7 +508188,7 @@
                   }
                 ],
                 "method": "PATCH",
-                "body": { "mode": "raw", "raw": "anim aliqua" }
+                "body": { "mode": "raw", "raw": "eiusmod" }
               },
               "status": "Forbidden",
               "code": 403,
@@ -507907,7 +508227,7 @@
                   }
                 ],
                 "method": "PATCH",
-                "body": { "mode": "raw", "raw": "anim aliqua" }
+                "body": { "mode": "raw", "raw": "eiusmod" }
               },
               "status": "Forbidden",
               "code": 403,
@@ -507946,7 +508266,7 @@
                   }
                 ],
                 "method": "PATCH",
-                "body": { "mode": "raw", "raw": "anim aliqua" }
+                "body": { "mode": "raw", "raw": "eiusmod" }
               },
               "status": "Forbidden",
               "code": 403,
@@ -507985,7 +508305,7 @@
                   }
                 ],
                 "method": "PATCH",
-                "body": { "mode": "raw", "raw": "anim aliqua" }
+                "body": { "mode": "raw", "raw": "eiusmod" }
               },
               "status": "Forbidden",
               "code": 403,
@@ -508024,7 +508344,7 @@
                   }
                 ],
                 "method": "PATCH",
-                "body": { "mode": "raw", "raw": "anim aliqua" }
+                "body": { "mode": "raw", "raw": "eiusmod" }
               },
               "status": "Unsupported Media Type",
               "code": 415,
@@ -508063,7 +508383,7 @@
                   }
                 ],
                 "method": "PATCH",
-                "body": { "mode": "raw", "raw": "anim aliqua" }
+                "body": { "mode": "raw", "raw": "eiusmod" }
               },
               "status": "Too Many Requests",
               "code": 429,
@@ -508102,7 +508422,7 @@
                   }
                 ],
                 "method": "PATCH",
-                "body": { "mode": "raw", "raw": "anim aliqua" }
+                "body": { "mode": "raw", "raw": "eiusmod" }
               },
               "status": "Bad Gateway",
               "code": 502,
@@ -508141,7 +508461,7 @@
                   }
                 ],
                 "method": "PATCH",
-                "body": { "mode": "raw", "raw": "anim aliqua" }
+                "body": { "mode": "raw", "raw": "eiusmod" }
               },
               "status": "Bad Gateway",
               "code": 502,
